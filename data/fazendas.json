@@ -7,11 +7,11 @@
  "atualizado_em": "2026-12-13",
  "resumo": [
   {
-   "valor": "7",
-   "rotulo": "imóveis rurais"
+   "valor": "9",
+   "rotulo": "imóveis rurais (PR e MS)"
   },
   {
-   "valor": "9.976",
+   "valor": "31.447",
    "rotulo": "hectares (CAR)"
   },
   {
@@ -579,6 +579,114 @@
     }
    ],
    "arquivo": "data/propriedades/F07.geojson"
+  },
+  {
+   "id": "F08",
+   "nome": "Fazenda Baguassu",
+   "car": "MS-5006903-13EA41D3AD004A31A25B3256E4CD7EA1",
+   "situacao": "Pendência crítica",
+   "area_ha": 20045.36,
+   "municipio_mapa": "Porto Murtinho – MS",
+   "info": {
+    "Município": "Porto Murtinho – MS",
+    "Titular": "PFF. Fazendas Reunidas Ltda",
+    "Área do imóvel (CAR)": "20.045,36 ha (250,57 módulos fiscais)",
+    "Situação do CAR": "Inscrito em 04/04/2020 · retificado em 09/04/2024 · sujeito à análise do IMASUL",
+    "Área consolidada (CAR)": "6.432,80 ha (32,1%)",
+    "Vegetação nativa (CAR)": "13.511,34 ha (67,4%)",
+    "APP declarada (CAR)": "824,47 ha",
+    "Reserva legal (CAR)": "0 ha declarados – mínimo de 20% = 4.009,07 ha",
+    "Matrículas": "2 matrículas no cartório de Porto Murtinho",
+    "Observação": "Diferença de 2,94 ha entre a área das matrículas e o desenho do CAR (ajuste fino). Imóvel fora do Paraná: incluído pelo recibo do CAR. Perímetro no mapa e Raio-X completo em preparação."
+   },
+   "documentos": [
+    {
+     "titulo": "Consulta pública do CAR (SICAR)",
+     "arquivo": "https://consultapublica.car.gov.br/publico/imoveis/index"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Reserva legal não declarada: delimitar 4.009 ha de RL dentro dos 13.511 ha de vegetação nativa e retificar o CAR (não há déficit de vegetação)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Acompanhar a análise do CAR no IMASUL e responder a eventuais notificações",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Levantar licenças e outorgas estaduais (IMASUL) da fazenda",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Gerar perímetro no mapa e Raio-X completo do imóvel",
+     "status": "Em andamento"
+    }
+   ],
+   "pontos": [
+    {
+     "nome": "Centro do imóvel (recibo do CAR)",
+     "coord": [
+      -57.09589,
+      -21.43604
+     ],
+     "descricao": "Fazenda Baguassu · 20.045 ha · PFF. Fazendas Reunidas Ltda"
+    }
+   ]
+  },
+  {
+   "id": "F09",
+   "nome": "Fazenda São Judas Tadeu",
+   "car": "MS-5002001-896D216555284A0AAEB538440C28731E",
+   "situacao": "Pendência crítica",
+   "area_ha": 1426.29,
+   "municipio_mapa": "Batayporã – MS",
+   "info": {
+    "Município": "Batayporã – MS",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "1.426,29 ha (35,66 módulos fiscais)",
+    "Situação do CAR": "Inscrito em 05/05/2016 · sem retificação desde então · sujeito à análise do IMASUL",
+    "Área consolidada (CAR)": "1.207,50 ha (84,7%)",
+    "Vegetação nativa (CAR)": "218,79 ha (15,3%)",
+    "APP declarada (CAR)": "23,44 ha",
+    "Reserva legal (CAR)": "218,79 ha declarados (15,3%) – mínimo de 20% = 285,26 ha – déficit de 66,5 ha",
+    "Matrículas": "4 matrículas no cartório de Batayporã",
+    "Observação": "Toda a vegetação nativa já está declarada como RL. Se a APP puder ser somada à RL (art. 15 do Código Florestal), o déficit cai para cerca de 43 ha. Imóvel fora do Paraná: incluído pelo recibo do CAR. Perímetro no mapa e Raio-X completo em preparação."
+   },
+   "documentos": [
+    {
+     "titulo": "Consulta pública do CAR (SICAR)",
+     "arquivo": "https://consultapublica.car.gov.br/publico/imoveis/index"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Reserva legal: déficit de 66,5 ha (cerca de 43 ha se a APP entrar no cômputo) – recompor, regenerar ou compensar via PRA",
+     "status": "Pendente"
+    },
+    {
+     "nome": "CAR sem atualização desde 2016: revisar e retificar",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Levantar licenças e outorgas estaduais (IMASUL) da fazenda",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Gerar perímetro no mapa e Raio-X completo do imóvel",
+     "status": "Em andamento"
+    }
+   ],
+   "pontos": [
+    {
+     "nome": "Centro do imóvel (recibo do CAR)",
+     "coord": [
+      -53.23977,
+      -22.18249
+     ],
+     "descricao": "Fazenda São Judas Tadeu · 1.426 ha · Pedro Favoreto Filho"
+    }
+   ]
   }
  ],
  "prazos": [
@@ -878,11 +986,11 @@
  ],
  "programa": {
   "titulo": "O projeto",
-  "texto": "Gestão ambiental dos negócios de Pedro Favoreto Filho e da PFF. Fazendas Reunidas Ltda: imóveis rurais do CAR, armazéns, aviação agrícola, captações de água e barragens, com licenças do IAT, outorgas do SIGARH, prazos e pendências de cada imóvel. Levantamento feito pela CS nas bases públicas (IAT, SIGARH, SICAR, SIGEF, Ibama e ANM) em 13/12/2026, com o Raio-X completo de cada imóvel anexado à ficha. O vínculo de cada imóvel foi identificado pela localização das licenças e outorgas e deve ser confirmado (áreas próprias ou arrendadas).",
+  "texto": "Gestão ambiental dos negócios de Pedro Favoreto Filho e da PFF. Fazendas Reunidas Ltda: imóveis rurais do CAR, armazéns, aviação agrícola, captações de água e barragens, com licenças do IAT, outorgas do SIGARH, prazos e pendências de cada imóvel. Inclui duas fazendas em Mato Grosso do Sul (Porto Murtinho e Batayporã), com dados dos recibos do CAR. Levantamento feito pela CS nas bases públicas (IAT, SIGARH, SICAR, SIGEF, Ibama e ANM) em 13/12/2026, com o Raio-X completo de cada imóvel anexado à ficha. O vínculo de cada imóvel foi identificado pela localização das licenças e outorgas e deve ser confirmado (áreas próprias ou arrendadas).",
   "etapas": [
    {
     "nome": "Etapa 1",
-    "texto": "– levantamento dos 2 titulares e dos 7 imóveis em 7 municípios, com Raio-X de cada imóvel (13/12/2026)."
+    "texto": "– levantamento dos 2 titulares e dos 9 imóveis em 9 municípios do PR e do MS, com Raio-X de cada imóvel do PR (13/12/2026)."
    },
    {
     "nome": "Etapa 2",

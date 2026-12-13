@@ -797,6 +797,8 @@ function destacarSelecionada() {
 
 function enquadrarTodas() {
     const todas = { type: 'FeatureCollection', features: fazendas.filter(f => geojsons[f.id] && naEtapa(f)).flatMap(f => geojsons[f.id].features) };
+    // imóveis ainda sem perímetro: entram no enquadramento pelo ponto central
+    fazendas.filter(f => !geojsons[f.id] && naEtapa(f)).forEach(f => (f.pontos || []).forEach(p => todas.features.push({ type: 'Feature', geometry: { type: 'Point', coordinates: p.coord }, properties: {} })));
     if (todas.features.length) map.fitBounds(boundsDe(todas), { padding: 50, duration: 800, maxZoom: 14 });
 }
 
@@ -806,6 +808,9 @@ function selecionarFazenda(id, voar) {
     destacarSelecionada();
     if (id && voar && geojsons[id]) {
         map.fitBounds(boundsDe(geojsons[id]), { padding: 60, duration: 900, maxZoom: 15 });
+    } else if (id && voar) {
+        const f = fazendas.find(x => x.id === id);
+        if (f && f.pontos && f.pontos[0]) map.flyTo({ center: f.pontos[0].coord, zoom: 11, duration: 900 });
     }
     if (id) {
         const card = document.querySelector(`.farm[data-id="${id}"]`);
