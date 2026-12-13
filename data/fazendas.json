@@ -1018,6 +1018,5 @@
   }
  ],
  "painel_pendencias": true,
- "rotulo_pendencias": true,
- "rotulo_campo_info": "Titular"
+ "rotulo_pendencias": true
 }

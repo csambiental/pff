@@ -554,7 +554,7 @@ function renderLegenda() {
     opsAtivas.filter(o => !o.grupo).forEach(o =>
         itens.push(`<div class="lg-item" title="Fonte: ${esc(o.fonte || '')}"><i class="lg-line" style="border-color:${o.cor}"></i>${esc(o.nome)}</div>`));
     const totalPontos = fazendas.reduce((n, f) => n + (f.pontos || []).length, 0);
-    if (totalPontos > 8) itens.push(`<div class="lg-item"><i class="lg-ring" style="border-color:#ffffff"></i>Aviários e pontos de água (${totalPontos}) – clique para ver</div>`);
+    if (totalPontos > 8) itens.push(`<div class="lg-item"><i class="lg-ring" style="border-color:#ffffff"></i>Licenças e pontos de água (${totalPontos}) – clique para ver</div>`);
     if (totalPontos <= 8) fazendas.forEach(f => (f.pontos || []).forEach(p => {
         const conteudo = `<i class="lg-ring" style="border-color:${f.cor}"></i>${esc(p.nome)}`;
         itens.push(p.documento
@@ -608,8 +608,8 @@ function renderPendencias() {
     if (!lista.length) return;
     card.hidden = false;
     const total = lista.reduce((n, x) => n + x.p.length, 0);
-    card.innerHTML = `<h2>Pendências por granja</h2>
-        <p class="hint">${total} pendências em ${lista.length} granjas. Clique no nome para ver no mapa.</p>
+    card.innerHTML = `<h2>Pendências por imóvel</h2>
+        <p class="hint">${total} pendências em ${lista.length} imóveis. Clique no nome para ver no mapa.</p>
         ${lista.map(x => `<div class="pend-grupo">
             <button type="button" class="pend-titulo" data-id="${esc(x.f.id)}"><span class="swatch" style="background:${x.f.cor}"></span>${esc(x.f.nome)}<span class="pend-badge">⚠ ${x.p.length}</span></button>
             <ul>${x.p.map(a => `<li>${esc(a.item || a.nome)}</li>`).join('')}</ul></div>`).join('')}`;
