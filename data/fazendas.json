@@ -1,0 +1,915 @@
+{
+ "cliente": {
+  "nome": "Pedro Favoreto Filho – Gestão ambiental",
+  "subtitulo": "Imóveis, empresas, licenças e outorgas · CS Consultoria Ambiental",
+  "selo": "Demonstração"
+ },
+ "atualizado_em": "2026-12-13",
+ "resumo": [
+  {
+   "valor": "7",
+   "rotulo": "imóveis rurais"
+  },
+  {
+   "valor": "9.976",
+   "rotulo": "hectares (CAR)"
+  },
+  {
+   "valor": "2",
+   "rotulo": "titulares (PF e PJ)"
+  },
+  {
+   "valor": "26",
+   "rotulo": "licenças, outorgas e obrigações"
+  }
+ ],
+ "lista_titulo": "Imóveis rurais",
+ "agrupar_por": {
+  "campo": "situacao",
+  "titulo": "Situação ambiental dos imóveis",
+  "cores": {
+   "Pendência crítica": "#e53935",
+   "Pendências a verificar": "#fb8c00",
+   "Regular – ajustes documentais": "#43a047"
+  }
+ },
+ "fazendas": [
+  {
+   "id": "F01",
+   "nome": "Faz. Nossa Senhora de Lourdes / Canaã",
+   "car": "PR-4126504-81D618F5257F4323BEA1A7BBBA0D870F",
+   "situacao": "Pendência crítica",
+   "area_ha": 1145.86,
+   "municipio_mapa": "Sertanópolis",
+   "info": {
+    "Município": "Sertanópolis – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Atividades": "Armazém de grãos, hangar de aviação agrícola, depósitos de agrotóxicos (uso próprio) e poço",
+    "Área do imóvel (CAR)": "1.145,86 ha",
+    "Situação do CAR": "Analisado – notificação pendente (atualizado em 16/01/2024)",
+    "SIGEF": "Faz. Nossa Senhora de Lourdes e Faz. Canaã",
+    "Licenças": "RLO 314.337 (armazém) até 06/02/2028 · LAS 366.787 (aviação agrícola) até 30/01/2030 · DLAM 267.880 e 283.410 (agrotóxicos) até 2032",
+    "Água": "Poço – DUIO 13204/2024 até 02/05/2027",
+    "Reserva legal (CAR)": "39,1 ha declarados (3,4%) – mínimo 229,2 ha",
+    "Regularização estimada (Raio-X)": "R$ 37.500",
+    "Vegetação nativa (análise CS)": "2,0% do imóvel (Menos de 5%)",
+    "Agricultura (análise CS)": "97,7% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "1,87 ha (6 trecho(s) de rio e 5 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4126504&car=PR-4126504-81D618F5257F4323BEA1A7BBBA0D870F"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder a notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Reserva legal: 39,1 ha declarados para mínimo de 229,2 ha – déficit de 190 ha (recompor, regenerar ou compensar via PRA)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Vegetação declarada 16,2 ha acima da medida no satélite",
+     "status": "Pendente"
+    },
+    {
+     "nome": "1 nascente de referência sem declaração no CAR",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Renovar a DUIO 13204/2024 do poço até 02/05/2027",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Protocolar a renovação da RLO 314.337 até 09/10/2027 (120 dias antes)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Conferir CTF/Ibama da aviação agrícola (TCFA trimestral e RAPP até 31/03)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Represa de 1,42 ha a regularizar",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Licenças vigentes do armazém, aviação agrícola e depósitos de agrotóxicos",
+     "status": "Concluída"
+    }
+   ],
+   "pontos": [
+    {
+     "nome": "RLO",
+     "coord": [
+      -51.00394,
+      -23.01214
+     ],
+     "descricao": "Beneficiamento e armazenamento de produtos agrícolas · Vigente · Pedro Favoreto Filho"
+    },
+    {
+     "nome": "LAS",
+     "coord": [
+      -50.99269,
+      -23.02042
+     ],
+     "descricao": "Prestação de serviços sanitários e fitossanitários · Vigente · Pedro Favoreto Filho"
+    },
+    {
+     "nome": "RLO",
+     "coord": [
+      -51.00385,
+      -23.01051
+     ],
+     "descricao": "Beneficiamento de grãos armazen., torref, depósito, moinho de trigo, sementes · Vencida · Pedro Favoreto Filho"
+    },
+    {
+     "nome": "Captação subterrânea (Poço tubular) 13204/2024/DUIO-GOUT",
+     "coord": [
+      -50.98366,
+      -23.0201
+     ],
+     "descricao": "Abastecimento de pulverizadores, Limpeza · Deferida · Pedro Favoreto Filho"
+    }
+   ],
+   "arquivo": "data/propriedades/F01.geojson"
+  },
+  {
+   "id": "F02",
+   "nome": "Fazenda Cachoeira",
+   "car": "PR-4126009-EC986F0439A3492EB40B6C7458DD6F61",
+   "situacao": "Pendência crítica",
+   "area_ha": 1721.11,
+   "municipio_mapa": "São Sebastião da Amoreira",
+   "info": {
+    "Município": "São Sebastião da Amoreira – PR",
+    "Titular": "Pedro Favoreto Filho e PFF. Fazendas Reunidas Ltda",
+    "Atividades": "Captações no rio e barragens (PFF); poço",
+    "Área do imóvel (CAR)": "1.721,11 ha",
+    "Situação do CAR": "Aguardando análise (atualizado em 16/04/2025)",
+    "SIGEF": "Certificado",
+    "Água": "4 outorgas prévias de captação da PFF irregulares desde 20/07/2023 (até 160 m³/h) · 3 barragens com outorga prévia até 2028 · poço DUIO 12640/2021 vencido em 17/08/2024",
+    "Nascentes": "14 nascentes de referência sem declaração no CAR",
+    "Regularização estimada (Raio-X)": "R$ 44.500",
+    "Vegetação nativa (análise CS)": "29,3% do imóvel (20% ou mais)",
+    "Agricultura (análise CS)": "70,7% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "11,24 ha (0 trecho(s) de rio e 21 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Licenças e outorgas – PFF Fazendas Reunidas",
+     "arquivo": "docs/titulares/licencas-outorgas-pff.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4126009&car=PR-4126009-EC986F0439A3492EB40B6C7458DD6F61"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Regularizar as 4 captações no rio da PFF (outorgas prévias vencidas em 20/07/2023)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Renovar a declaração do poço DUIO 12640/2021 (vencida em 17/08/2024)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Obter as outorgas de direito das 3 barragens antes de 2028",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Declarar as 14 nascentes de referência no CAR",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Corrigir 104,7 ha de sobreposição com o CAR vizinho",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Conferir as 5 barragens no SNISB/IAT (segurança de barragem)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Declarar os 504,3 ha de vegetação nativa (pode reforçar a reserva legal)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "APP declarada 91,2 ha maior que a estimada – conferir hidrografia",
+     "status": "Pendente"
+    }
+   ],
+   "pontos": [
+    {
+     "nome": "Barragem/soleira 11204/2026/OP-GOUT",
+     "coord": [
+      -50.72898,
+      -23.46471
+     ],
+     "descricao": "Captação · Deferida · Pff. Fazendas Reunidas Ltda"
+    },
+    {
+     "nome": "Barragem/soleira 11940/2026/OP-GOUT",
+     "coord": [
+      -50.72533,
+      -23.46131
+     ],
+     "descricao": "Acumulação · Deferida · Pff. Fazendas Reunidas Ltda"
+    },
+    {
+     "nome": "Barragem/soleira 12167/2026/OP-GOUT",
+     "coord": [
+      -50.70196,
+      -23.46092
+     ],
+     "descricao": "Captação · Deferida · Pff. Fazendas Reunidas Ltda"
+    }
+   ],
+   "arquivo": "data/propriedades/F02.geojson"
+  },
+  {
+   "id": "F03",
+   "nome": "Imóvel vizinho da Cachoeira",
+   "car": "PR-4126009-E495B30178AD47C6A128457D1AE06B41",
+   "situacao": "Pendências a verificar",
+   "area_ha": 469.29,
+   "municipio_mapa": "São Sebastião da Amoreira",
+   "info": {
+    "Município": "São Sebastião da Amoreira – PR",
+    "Titular": "A confirmar (captação da PFF na divisa)",
+    "Área do imóvel (CAR)": "469,29 ha",
+    "Situação do CAR": "Aguardando análise (atualizado em 16/08/2021)",
+    "Reserva legal (CAR)": "79,0 ha (16,8%) – déficit de 14,9 ha",
+    "Barragem": "Represa Bombinha (SNISB/ANA, risco médio)",
+    "Regularização estimada (Raio-X)": "R$ 50.000",
+    "Vegetação nativa (análise CS)": "11,0% do imóvel (10% a 20%)",
+    "Agricultura (análise CS)": "88,6% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "3,85 ha (0 trecho(s) de rio e 7 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Licenças e outorgas – PFF Fazendas Reunidas",
+     "arquivo": "docs/titulares/licencas-outorgas-pff.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4126009&car=PR-4126009-E495B30178AD47C6A128457D1AE06B41"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Confirmar se o imóvel é do grupo (captação da PFF na divisa)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Reserva legal: déficit declarado de 14,9 ha",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Vegetação declarada 27,3 ha acima da medida",
+     "status": "Pendente"
+    },
+    {
+     "nome": "5 nascentes de referência sem declaração",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Represa Bombinha: conferir segurança de barragem",
+     "status": "Pendente"
+    },
+    {
+     "nome": "2 represas sem barragem cadastrada a regularizar",
+     "status": "Pendente"
+    }
+   ],
+   "pontos": [
+    {
+     "nome": "Barragem/soleira 11204/2026/OP-GOUT",
+     "coord": [
+      -50.72898,
+      -23.46471
+     ],
+     "descricao": "Captação · Deferida · Pff. Fazendas Reunidas Ltda"
+    }
+   ],
+   "arquivo": "data/propriedades/F03.geojson"
+  },
+  {
+   "id": "F04",
+   "nome": "Fazenda Bela Vista",
+   "car": "PR-4111803-BA09A9CDBCEC4DF5B90A245BC6575730",
+   "situacao": "Pendência crítica",
+   "area_ha": 1150.77,
+   "municipio_mapa": "Jacarezinho",
+   "info": {
+    "Município": "Jacarezinho – PR",
+    "Titular": "Pedro Favoreto Filho (armazém)",
+    "Atividades": "Armazém de grãos",
+    "Área do imóvel (CAR)": "1.150,77 ha",
+    "Situação do CAR": "Aguardando análise",
+    "SIGEF": "Fazenda Bela Vista – Parte 1 (1 parcela sem registro em cartório)",
+    "Licença": "DLAM 153.708 vencida em 07/01/2025",
+    "Água": "Captação superficial DUIO 10713/2024 no imóvel até 08/02/2027 (titular a confirmar)",
+    "Regularização estimada (Raio-X)": "R$ 40.700",
+    "Vegetação nativa (análise CS)": "10,9% do imóvel (10% a 20%)",
+    "Agricultura (análise CS)": "88,0% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "53,12 ha (17 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4111803&car=PR-4111803-BA09A9CDBCEC4DF5B90A245BC6575730"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Renovar a DLAM 153.708 do armazém (vencida em 07/01/2025)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Vegetação arbórea de 10,9% do imóvel (mínimo 20%)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Vegetação declarada 89,8 ha acima da medida",
+     "status": "Pendente"
+    },
+    {
+     "nome": "APP declarada 14,5 ha menor que a estimada",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Confirmar o titular da captação DUIO 10713/2024 (vence 08/02/2027)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Averbar a certificação SIGEF na matrícula",
+     "status": "Pendente"
+    }
+   ],
+   "pontos": [
+    {
+     "nome": "DLAM",
+     "coord": [
+      -49.99298,
+      -23.05415
+     ],
+     "descricao": "Beneficiamento e armazenamento de produtos agrícolas · Vencida · Pedro Favoreto Filho"
+    }
+   ],
+   "arquivo": "data/propriedades/F04.geojson"
+  },
+  {
+   "id": "F05",
+   "nome": "Imóvel do armazém de Prado Ferreira",
+   "car": "PR-4120333-951B05546ED9443987B699DB55BED481",
+   "situacao": "Pendências a verificar",
+   "area_ha": 2698.78,
+   "municipio_mapa": "Prado Ferreira",
+   "info": {
+    "Município": "Prado Ferreira – PR",
+    "Titular": "Pedro Favoreto Filho (armazém)",
+    "Atividades": "Armazém de grãos",
+    "Área do imóvel (CAR)": "2.698,78 ha",
+    "Situação do CAR": "Aguardando análise",
+    "SIGEF": "Não localizado",
+    "Licença": "DLAM 230.238 até 18/04/2031",
+    "Água": "Nenhuma outorga localizada para o armazém",
+    "Regularização estimada (Raio-X)": "R$ 41.000",
+    "Vegetação nativa (análise CS)": "25,1% do imóvel (20% ou mais)",
+    "Agricultura (análise CS)": "74,1% do imóvel (2023)",
+    "SIGEF (análise CS)": "Não localizado no SIGEF",
+    "APP estimada (análise CS)": "77,54 ha (90 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4120333&car=PR-4120333-951B05546ED9443987B699DB55BED481"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Regularizar a fonte de água do armazém (outorga ou dispensa)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Georreferenciamento e certificação no SIGEF/INCRA",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Regularizar 2 represas (2,12 e 1,28 ha)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Reserva legal declarada 74,6 ha acima da vegetação medida",
+     "status": "Pendente"
+    },
+    {
+     "nome": "DLAM 230.238 do armazém vigente até 18/04/2031",
+     "status": "Concluída"
+    }
+   ],
+   "pontos": [
+    {
+     "nome": "AA",
+     "coord": [
+      -51.31398,
+      -22.99888
+     ],
+     "descricao": "Transposição de bacias hidrográficas · Vencida · Pedro Favoreto Filho"
+    },
+    {
+     "nome": "DLAM",
+     "coord": [
+      -51.34469,
+      -23.00601
+     ],
+     "descricao": "Beneficiamento e armazenamento de produtos agrícolas · Vigente · Pedro Favoreto Filho"
+    }
+   ],
+   "arquivo": "data/propriedades/F05.geojson"
+  },
+  {
+   "id": "F06",
+   "nome": "Imóvel do armazém de Jaguapitã",
+   "car": "PR-4111902-909585E79CC84A09B4D6BF56AA695F24",
+   "situacao": "Pendência crítica",
+   "area_ha": 1933.63,
+   "municipio_mapa": "Jaguapitã",
+   "info": {
+    "Município": "Jaguapitã – PR",
+    "Titular": "Pedro Favoreto Filho (armazém a 109 m da divisa)",
+    "Atividades": "Armazém de grãos",
+    "Área do imóvel (CAR)": "1.933,63 ha",
+    "Situação do CAR": "Aguardando análise (notificação já respondida)",
+    "SIGEF": "Certificado",
+    "Licença": "LO 268.232 vencida em 25/04/2026",
+    "Regularização estimada (Raio-X)": "R$ 24.000",
+    "Vegetação nativa (análise CS)": "25,6% do imóvel (20% ou mais)",
+    "Agricultura (análise CS)": "73,4% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "89,31 ha (39 trecho(s) de rio e 10 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4111902&car=PR-4111902-909585E79CC84A09B4D6BF56AA695F24"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Renovar a LO 268.232 do armazém (vencida em 25/04/2026)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Confirmar se o armazém está dentro do imóvel (ponto a 109 m da divisa)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "4 nascentes de referência sem declaração",
+     "status": "Pendente"
+    },
+    {
+     "nome": "26,9 ha de uso em APP sem declaração como área consolidada",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Notificação do SICAR respondida – acompanhar nova análise",
+     "status": "Em andamento"
+    }
+   ],
+   "pontos": [
+    {
+     "nome": "LO",
+     "coord": [
+      -51.46233,
+      -23.15167
+     ],
+     "descricao": "Beneficiamento e armazenamento de produtos agrícolas · Vencida · Pedro Favoreto Filho"
+    }
+   ],
+   "arquivo": "data/propriedades/F06.geojson"
+  },
+  {
+   "id": "F07",
+   "nome": "Faz. Virgínia / Doralice",
+   "car": "PR-4109807-8072D23C28BE46609A47A54961842BEC",
+   "situacao": "Pendências a verificar",
+   "area_ha": 856.32,
+   "municipio_mapa": "Ibiporã",
+   "info": {
+    "Município": "Ibiporã – PR",
+    "Titular": "A confirmar (cascalheira de 2016 em nome do Pedro)",
+    "Área do imóvel (CAR)": "856,32 ha",
+    "Situação do CAR": "Aguardando análise (atualizado em 21/06/2021)",
+    "SIGEF": "Faz. Virgínia e Faz. Doralice",
+    "Licença": "AA 44.546 (pequena cascalheira) vencida em 02/03/2017",
+    "Regularização estimada (Raio-X)": "R$ 35.000",
+    "Vegetação nativa (análise CS)": "27,5% do imóvel (20% ou mais)",
+    "Agricultura (análise CS)": "68,9% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "30,31 ha (313 trecho(s) de rio e 3 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4109807&car=PR-4109807-8072D23C28BE46609A47A54961842BEC"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Confirmar o vínculo com o imóvel (cascalheira de 2016)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Vegetação declarada 38,6 ha acima da medida",
+     "status": "Pendente"
+    },
+    {
+     "nome": "3 nascentes de referência sem declaração",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Processo de areia na ANM sobre 0,39 ha – conferir servidão",
+     "status": "Pendente"
+    }
+   ],
+   "pontos": [
+    {
+     "nome": "AA",
+     "coord": [
+      -50.96674,
+      -23.29253
+     ],
+     "descricao": "Explotação de Pequenas Cascalheiras · Vencida · Pedro Favoreto Filho"
+    }
+   ],
+   "arquivo": "data/propriedades/F07.geojson"
+  }
+ ],
+ "prazos": [
+  {
+   "data": "2024-08-17",
+   "titulo": "Fazenda Cachoeira – poço DUIO 12640/2021 (Pedro)",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F02/raiox.pdf"
+   }
+  },
+  {
+   "data": "2023-07-20",
+   "titulo": "Fazenda Cachoeira – 4 outorgas prévias de captação da PFF (24265/2023, 12003/2022, 24400/2023, 24888/2023)",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F02/raiox.pdf"
+   }
+  },
+  {
+   "data": "2025-01-07",
+   "titulo": "Jacarezinho – DLAM 153.708 do armazém",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F04/raiox.pdf"
+   }
+  },
+  {
+   "data": "2026-04-25",
+   "titulo": "Jaguapitã – LO 268.232 do armazém",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F06/raiox.pdf"
+   }
+  },
+  {
+   "data": "2027-01-05",
+   "titulo": "Sertanópolis – TCFA do trimestre (Ibama, se houver CTF)",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F01/raiox.pdf"
+   }
+  },
+  {
+   "data": "2027-02-08",
+   "titulo": "Faz. Bela Vista – captação DUIO 10713/2024 (titular a confirmar)",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F04/raiox.pdf"
+   }
+  },
+  {
+   "data": "2027-03-31",
+   "titulo": "Sertanópolis – relatório anual do CTF (RAPP) da aviação agrícola",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F01/raiox.pdf"
+   }
+  },
+  {
+   "data": "2027-05-02",
+   "titulo": "Sertanópolis – poço DUIO 13204/2024",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F01/raiox.pdf"
+   }
+  },
+  {
+   "data": "2027-07-03",
+   "titulo": "Londrina – anuência para perfuração de poço AP 11693/2026 (PFF)",
+   "documento": {
+    "titulo": "Licenças e outorgas – PFF",
+    "arquivo": "docs/titulares/licencas-outorgas-pff.pdf"
+   }
+  },
+  {
+   "data": "2027-10-09",
+   "titulo": "Sertanópolis – protocolar renovação da RLO 314.337 (120 dias antes)",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F01/raiox.pdf"
+   }
+  },
+  {
+   "data": "2028-02-06",
+   "titulo": "Sertanópolis – RLO 314.337 do armazém",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F01/raiox.pdf"
+   }
+  },
+  {
+   "data": "2028-06-03",
+   "titulo": "Fazenda Cachoeira – barragem OP 11204/2026 (PFF)",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F02/raiox.pdf"
+   }
+  },
+  {
+   "data": "2028-08-21",
+   "titulo": "Fazenda Cachoeira – barragem OP 11940/2026 (PFF)",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F02/raiox.pdf"
+   }
+  },
+  {
+   "data": "2028-09-21",
+   "titulo": "Fazenda Cachoeira – barragem OP 12167/2026 (PFF)",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F02/raiox.pdf"
+   }
+  },
+  {
+   "data": "2030-01-30",
+   "titulo": "Sertanópolis – LAS 366.787 aviação agrícola",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F01/raiox.pdf"
+   }
+  },
+  {
+   "data": "2031-04-18",
+   "titulo": "Prado Ferreira – DLAM 230.238 do armazém",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F05/raiox.pdf"
+   }
+  },
+  {
+   "data": "2032-04-18",
+   "titulo": "Sertanópolis – DLAM 267.880 depósito de agrotóxicos",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F01/raiox.pdf"
+   }
+  },
+  {
+   "data": "2032-10-26",
+   "titulo": "Sertanópolis – DLAM 283.410 depósito de agrotóxicos",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F01/raiox.pdf"
+   }
+  }
+ ],
+ "camadas": [
+  {
+   "id": "an-app",
+   "nome": "APP estimada (faixa legal)",
+   "arquivo": "data/analise/app.geojson",
+   "tipo": "fill",
+   "cor": "#ff1744",
+   "opacidade": 0.55,
+   "rotulo": false,
+   "campos": [
+    "propriedade",
+    "Área (ha)",
+    "Critério"
+   ]
+  },
+  {
+   "id": "an-rios",
+   "nome": "Rios e córregos (FBDS)",
+   "arquivo": "data/analise/rios.geojson",
+   "tipo": "line",
+   "cor": "#4fc3f7",
+   "largura": 2.6,
+   "tracejado": false,
+   "rotulo": false
+  },
+  {
+   "id": "an-nascentes",
+   "nome": "Nascentes (FBDS)",
+   "arquivo": "data/analise/nascentes.geojson",
+   "tipo": "circle",
+   "cor": "#00e5ff",
+   "rotulo": false,
+   "campos": [
+    "propriedade"
+   ]
+  },
+  {
+   "id": "an-massas",
+   "nome": "Represas e massas d'água",
+   "arquivo": "data/analise/massas.geojson",
+   "tipo": "fill",
+   "cor": "#1e88e5",
+   "opacidade": 0.5,
+   "rotulo": false,
+   "campos": [
+    "Tipo",
+    "Área (ha)"
+   ]
+  },
+  {
+   "id": "an-sigef",
+   "oculta": true,
+   "nome": "Parcelas certificadas (SIGEF)",
+   "arquivo": "data/analise/sigef.geojson",
+   "tipo": "fill",
+   "cor": "#ab47bc",
+   "opacidade": 0.15,
+   "rotulo": false,
+   "campos": [
+    "propriedade",
+    "Situação",
+    "Certificado em",
+    "Área (ha)"
+   ]
+  },
+  {
+   "id": "an-vizinhos",
+   "oculta": true,
+   "nome": "Imóveis vizinhos (CAR)",
+   "arquivo": "data/analise/vizinhos.geojson",
+   "tipo": "fill",
+   "cor": "#bdbdbd",
+   "opacidade": 0.08,
+   "rotulo": false,
+   "campos": [
+    "CAR",
+    "Área (ha)",
+    "Situação"
+   ]
+  },
+  {
+   "id": "an-outorgas",
+   "nome": "Outorgas de água no entorno (1 km)",
+   "arquivo": "data/analise/outorgas.geojson",
+   "tipo": "circle",
+   "cor_por": "grupo",
+   "rotulo": false,
+   "cores": {
+    "Captação superficial": "#0288d1",
+    "Poço (água subterrânea)": "#6a1b9a",
+    "Barragem / soleira": "#00897b",
+    "Lançamento de efluentes": "#8d6e63",
+    "Obras e intervenções em rios": "#f9a825"
+   },
+   "campos": [
+    "Documento",
+    "Portaria / declaração",
+    "Situação",
+    "Finalidade",
+    "Corpo hídrico / aquífero",
+    "Vazão máxima (m³/h)",
+    "Vencimento",
+    "Distância da propriedade"
+   ]
+  },
+  {
+   "id": "an-licencas",
+   "oculta": true,
+   "nome": "Licenças ambientais no entorno (1 km)",
+   "arquivo": "data/analise/licencas.geojson",
+   "tipo": "circle",
+   "cor_por": "grupo",
+   "rotulo": false,
+   "cores": {
+    "Licença de Operação": "#2e7d32",
+    "Licença Simplificada": "#66bb6a",
+    "Dispensa de licenciamento": "#9e9d24",
+    "Licença Prévia / de Instalação": "#ffa000",
+    "Licença por Adesão e Compromisso": "#26a69a",
+    "Autorização Ambiental": "#5c6bc0"
+   },
+   "campos": [
+    "Situação",
+    "Atividade",
+    "Nº do documento",
+    "Emissão",
+    "Validade",
+    "Protocolo",
+    "Distância da propriedade"
+   ]
+  },
+  {
+   "id": "an-barragens",
+   "oculta": true,
+   "nome": "Barragens cadastradas (SNISB)",
+   "arquivo": "data/analise/barragens.geojson",
+   "tipo": "circle",
+   "cor": "#ff7043",
+   "rotulo": false,
+   "campos": [
+    "Categoria de risco",
+    "Dano potencial associado (DPA)",
+    "Uso principal",
+    "Curso d'água",
+    "Altura (m)",
+    "Distância da propriedade"
+   ]
+  }
+ ],
+ "programa": {
+  "titulo": "O projeto",
+  "texto": "Gestão ambiental dos negócios de Pedro Favoreto Filho e da PFF. Fazendas Reunidas Ltda: imóveis rurais do CAR, armazéns, aviação agrícola, captações de água e barragens, com licenças do IAT, outorgas do SIGARH, prazos e pendências de cada imóvel. Levantamento feito pela CS nas bases públicas (IAT, SIGARH, SICAR, SIGEF, Ibama e ANM) em 13/12/2026, com o Raio-X completo de cada imóvel anexado à ficha. O vínculo de cada imóvel foi identificado pela localização das licenças e outorgas e deve ser confirmado (áreas próprias ou arrendadas).",
+  "etapas": [
+   {
+    "nome": "Etapa 1",
+    "texto": "– levantamento dos 2 titulares e dos 7 imóveis em 7 municípios, com Raio-X de cada imóvel (13/12/2026)."
+   },
+   {
+    "nome": "Etapa 2",
+    "texto": "– conferência com o cliente: matrículas, áreas arrendadas, CNPJ das empresas e documentos em mãos."
+   },
+   {
+    "nome": "Etapa 3",
+    "texto": "– gestão contínua: alertas de vencimento aos 90, 60 e 30 dias, renovações e respostas ao SICAR pela CS."
+   }
+  ]
+ },
+ "camadas_opcionais": [
+  {
+   "id": "bacias",
+   "nome": "Bacias hidrográficas (PR)",
+   "arquivo": "data/bacias/bacias_parana.geojson",
+   "cor": "#29b6f6",
+   "largura": 2.6,
+   "halo": true,
+   "preenchimento": 0.05,
+   "rotulo_campo": "nome",
+   "rotulo_tamanho": 13,
+   "fonte": "ANA/SNIRH – unidades estaduais de gestão",
+   "clicavel": true
+  }
+ ],
+ "painel_pendencias": true,
+ "rotulo_pendencias": true,
+ "rotulo_campo_info": "Titular"
+}
