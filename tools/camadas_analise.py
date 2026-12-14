@@ -33,6 +33,8 @@ for f in cfg['fazendas']:
     D = f'{BASE}/{cod}'
     if not os.path.exists(f'{D}/config.json'):
         print(f['id'], 'município', cod, 'ainda não processado na Análise Rural'); continue
+    if not os.path.exists(f"data/propriedades/{f['id']}.geojson"):
+        print(f['id'], 'sem perímetro ainda'); continue
     g = unary_union([shape(x['geometry']) for x in json.load(open(f"data/propriedades/{f['id']}.geojson"))['features']])
     ida, volta = projetores(g.centroid.y)
     gm = ida(g)

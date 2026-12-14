@@ -4,19 +4,19 @@
   "subtitulo": "Imóveis, empresas, licenças e outorgas · CS Consultoria Ambiental",
   "selo": "Demonstração"
  },
- "atualizado_em": "2026-12-13",
+ "atualizado_em": "2026-12-14",
  "resumo": [
   {
-   "valor": "9",
-   "rotulo": "imóveis rurais (PR e MS)"
+   "valor": "24",
+   "rotulo": "imóveis rurais do grupo (PR e MS)"
   },
   {
-   "valor": "31.447",
+   "valor": "34.290",
    "rotulo": "hectares (CAR)"
   },
   {
-   "valor": "2",
-   "rotulo": "titulares (PF e PJ)"
+   "valor": "6",
+   "rotulo": "titulares (PF, PJ e familiares)"
   },
   {
    "valor": "26",
@@ -36,7 +36,7 @@
  "fazendas": [
   {
    "id": "F01",
-   "nome": "Faz. Nossa Senhora de Lourdes / Canaã",
+   "nome": "Fazenda Nossa Senhora de Lourdes",
    "car": "PR-4126504-81D618F5257F4323BEA1A7BBBA0D870F",
    "situacao": "Pendência crítica",
    "area_ha": 1145.86,
@@ -52,11 +52,11 @@
     "Água": "Poço – DUIO 13204/2024 até 02/05/2027",
     "Reserva legal (CAR)": "39,1 ha declarados (3,4%) – mínimo 229,2 ha",
     "Regularização estimada (Raio-X)": "R$ 37.500",
+    "Histórico (IAT)": "Armazém: RLO 16.247 (2013–2018) → LP ampliação 117.345 (2016) → RLO 153.358 (2019–2023) → RLO 314.337 (2024–2028). Agrotóxicos: LP 113.044 → LI 139.121 → LO 150.817 (até 11/2022) → DLAM 283.410 (até 2032)",
     "Vegetação nativa (análise CS)": "2,0% do imóvel (Menos de 5%)",
     "Agricultura (análise CS)": "97,7% do imóvel (2023)",
     "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
-    "APP estimada (análise CS)": "1,87 ha (6 trecho(s) de rio e 5 nascente(s) no entorno de 300 m)",
-    "Histórico (IAT)": "Armazém: RLO 16.247 (2013–2018) → LP ampliação 117.345 (2016) → RLO 153.358 (2019–2023) → RLO 314.337 (2024–2028). Agrotóxicos: LP 113.044 → LI 139.121 → LO 150.817 (até 11/2022) → DLAM 283.410 (até 2032)"
+    "APP estimada (análise CS)": "1,87 ha (6 trecho(s) de rio e 5 nascente(s) no entorno de 300 m)"
    },
    "documentos": [
     {
@@ -155,7 +155,7 @@
    "municipio_mapa": "São Sebastião da Amoreira",
    "info": {
     "Município": "São Sebastião da Amoreira – PR",
-    "Titular": "Pedro Favoreto Filho e PFF. Fazendas Reunidas Ltda",
+    "Titular": "PFF. Fazendas Reunidas Ltda",
     "Atividades": "Captações no rio e barragens (PFF); poço",
     "Área do imóvel (CAR)": "1.721,11 ha",
     "Situação do CAR": "Aguardando análise (atualizado em 16/04/2025)",
@@ -163,6 +163,7 @@
     "Água": "4 outorgas prévias de captação da PFF irregulares desde 20/07/2023 (até 160 m³/h) · 3 barragens com outorga prévia até 2028 · poço DUIO 12640/2021 vencido em 17/08/2024",
     "Nascentes": "14 nascentes de referência sem declaração no CAR",
     "Regularização estimada (Raio-X)": "R$ 44.500",
+    "CARs das glebas": "13 CARs individuais das glebas 5 a 22 cancelados por decisão administrativa – a área ficou unificada neste CAR",
     "Vegetação nativa (análise CS)": "29,3% do imóvel (20% ou mais)",
     "Agricultura (análise CS)": "70,7% do imóvel (2023)",
     "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
@@ -246,14 +247,14 @@
   },
   {
    "id": "F03",
-   "nome": "Imóvel vizinho da Cachoeira",
+   "nome": "Imóvel vizinho da Cachoeira (fora da listagem do grupo)",
    "car": "PR-4126009-E495B30178AD47C6A128457D1AE06B41",
    "situacao": "Pendências a verificar",
    "area_ha": 469.29,
    "municipio_mapa": "São Sebastião da Amoreira",
    "info": {
     "Município": "São Sebastião da Amoreira – PR",
-    "Titular": "A confirmar (captação da PFF na divisa)",
+    "Titular": "Terceiro – não consta na listagem de CARs do grupo",
     "Área do imóvel (CAR)": "469,29 ha",
     "Situação do CAR": "Aguardando análise (atualizado em 16/08/2021)",
     "Reserva legal (CAR)": "79,0 ha (16,8%) – déficit de 14,9 ha",
@@ -280,7 +281,7 @@
    ],
    "adequacoes": [
     {
-     "nome": "Confirmar se o imóvel é do grupo (captação da PFF na divisa)",
+     "nome": "Imóvel fora da listagem do grupo, mas com barragem OP 11204/2026 da PFF: formalizar arrendamento, servidão ou anuência do proprietário",
      "status": "Pendente"
     },
     {
@@ -318,26 +319,26 @@
   },
   {
    "id": "F04",
-   "nome": "Fazenda Bela Vista",
+   "nome": "Fazenda Flora",
    "car": "PR-4111803-BA09A9CDBCEC4DF5B90A245BC6575730",
    "situacao": "Pendência crítica",
    "area_ha": 1150.77,
    "municipio_mapa": "Jacarezinho",
    "info": {
     "Município": "Jacarezinho – PR",
-    "Titular": "Pedro Favoreto Filho (armazém)",
+    "Titular": "PFF. Fazendas Reunidas Ltda",
     "Atividades": "Armazém de grãos",
     "Área do imóvel (CAR)": "1.150,77 ha",
     "Situação do CAR": "Aguardando análise",
-    "SIGEF": "Fazenda Bela Vista – Parte 1 (1 parcela sem registro em cartório)",
+    "SIGEF": "Fazenda Flora – Parte 1 (1 parcela sem registro em cartório)",
     "Licença": "DLAM 153.708 vencida em 07/01/2025",
     "Água": "Captação superficial DUIO 10713/2024 no imóvel até 08/02/2027 (titular a confirmar)",
     "Regularização estimada (Raio-X)": "R$ 40.700",
+    "Desmatamento PRODES/INPE após 2008": "9,61 ha dentro do imóvel: 2,67 ha (2019), 1,49 ha (2020) e 5,45 ha (2022) – Mata Atlântica",
     "Vegetação nativa (análise CS)": "10,9% do imóvel (10% a 20%)",
     "Agricultura (análise CS)": "88,0% do imóvel (2023)",
     "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
-    "APP estimada (análise CS)": "53,12 ha (17 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)",
-    "Desmatamento PRODES/INPE após 2008": "9,61 ha dentro do imóvel: 2,67 ha (2019), 1,49 ha (2020) e 5,45 ha (2022) – Mata Atlântica"
+    "APP estimada (análise CS)": "53,12 ha (17 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
    },
    "documentos": [
     {
@@ -393,14 +394,14 @@
   },
   {
    "id": "F05",
-   "nome": "Imóvel do armazém de Prado Ferreira",
+   "nome": "Fazenda Fim da Picada",
    "car": "PR-4120333-951B05546ED9443987B699DB55BED481",
    "situacao": "Pendências a verificar",
    "area_ha": 2698.78,
    "municipio_mapa": "Prado Ferreira",
    "info": {
     "Município": "Prado Ferreira – PR",
-    "Titular": "Pedro Favoreto Filho (armazém)",
+    "Titular": "Pedro Favoreto Filho",
     "Atividades": "Armazém de grãos",
     "Área do imóvel (CAR)": "2.698,78 ha",
     "Situação do CAR": "Aguardando análise",
@@ -467,25 +468,25 @@
   },
   {
    "id": "F06",
-   "nome": "Imóvel do armazém de Jaguapitã",
+   "nome": "Fazenda Maragogipe",
    "car": "PR-4111902-909585E79CC84A09B4D6BF56AA695F24",
    "situacao": "Pendência crítica",
    "area_ha": 1933.63,
    "municipio_mapa": "Jaguapitã",
    "info": {
     "Município": "Jaguapitã – PR",
-    "Titular": "Pedro Favoreto Filho (armazém a 109 m da divisa)",
+    "Titular": "Familiar do grupo (pessoa física) · armazém de Pedro Favoreto Filho a 109 m da divisa",
     "Atividades": "Armazém de grãos",
     "Área do imóvel (CAR)": "1.933,63 ha",
     "Situação do CAR": "Aguardando análise (notificação já respondida)",
     "SIGEF": "Certificado",
     "Licença": "LO 268.232 vencida em 25/04/2026 · DLAM 165.347 vencida em 21/07/2025 (ponto a 300 m do armazém)",
     "Regularização estimada (Raio-X)": "R$ 24.000",
+    "Histórico (IAT)": "LP 139.122 (2018) → LI 146.748 (2018) → LO 268.232 (2022–2026)",
     "Vegetação nativa (análise CS)": "25,6% do imóvel (20% ou mais)",
     "Agricultura (análise CS)": "73,4% do imóvel (2023)",
     "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
-    "APP estimada (análise CS)": "89,31 ha (39 trecho(s) de rio e 10 nascente(s) no entorno de 300 m)",
-    "Histórico (IAT)": "LP 139.122 (2018) → LI 146.748 (2018) → LO 268.232 (2022–2026)"
+    "APP estimada (análise CS)": "89,31 ha (39 trecho(s) de rio e 10 nascente(s) no entorno de 300 m)"
    },
    "documentos": [
     {
@@ -537,14 +538,14 @@
   },
   {
    "id": "F07",
-   "nome": "Faz. Virgínia / Doralice",
+   "nome": "Fazenda Doralice",
    "car": "PR-4109807-8072D23C28BE46609A47A54961842BEC",
    "situacao": "Pendências a verificar",
    "area_ha": 856.32,
    "municipio_mapa": "Ibiporã",
    "info": {
     "Município": "Ibiporã – PR",
-    "Titular": "A confirmar (cascalheira de 2016 em nome do Pedro)",
+    "Titular": "Pedro Favoreto Filho",
     "Área do imóvel (CAR)": "856,32 ha",
     "Situação do CAR": "Aguardando análise (atualizado em 21/06/2021)",
     "SIGEF": "Faz. Virgínia e Faz. Doralice",
@@ -707,6 +708,538 @@
      "descricao": "Fazenda São Judas Tadeu · 1.426 ha · Pedro Favoreto Filho"
     }
    ]
+  },
+  {
+   "id": "F10",
+   "nome": "Estância Copa Cabana",
+   "car": "PR-4126504-A94159DAA39241FD9F5559B4F476D9C9",
+   "situacao": "Regular – ajustes documentais",
+   "area_ha": 27.3936,
+   "municipio_mapa": "Sertanópolis",
+   "info": {
+    "Município": "Sertanópolis – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "27,39 ha",
+    "Situação do CAR": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "Vegetação nativa (análise CS)": "7,7% do imóvel (5% a 10%)",
+    "Agricultura (análise CS)": "89,3% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "0,00 ha (0 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4126504&car=PR-4126504-A94159DAA39241FD9F5559B4F476D9C9"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "CAR analisado e em conformidade com o Código Florestal",
+     "status": "Concluída"
+    }
+   ],
+   "arquivo": "data/propriedades/F10.geojson"
+  },
+  {
+   "id": "F11",
+   "nome": "Fazenda Capela",
+   "car": "PR-4126504-B7DCC1DB36F44854B9076CD5F5C8A6FD",
+   "situacao": "Pendência crítica",
+   "area_ha": 86.0011,
+   "municipio_mapa": "Sertanópolis",
+   "info": {
+    "Município": "Sertanópolis – PR",
+    "Titular": "Familiar do grupo (pessoa física)",
+    "Área do imóvel (CAR)": "85,92 ha",
+    "Situação do CAR": "Aguardando análise, após revisão ou atendimento da notificação",
+    "Vegetação nativa (análise CS)": "3,1% do imóvel (Menos de 5%)",
+    "Agricultura (análise CS)": "96,9% do imóvel (2023)",
+    "SIGEF (análise CS)": "Não localizado no SIGEF",
+    "APP estimada (análise CS)": "3,62 ha (1 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4126504&car=PR-4126504-B7DCC1DB36F44854B9076CD5F5C8A6FD"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Notificação do SICAR respondida – acompanhar a nova análise",
+     "status": "Em andamento"
+    }
+   ],
+   "arquivo": "data/propriedades/F11.geojson"
+  },
+  {
+   "id": "F12",
+   "nome": "Fazenda Cascavel",
+   "car": "PR-4111902-E11C66818FB14A2DA6CB5ED0A38CC0E0",
+   "situacao": "Pendência crítica",
+   "area_ha": 177.9175,
+   "municipio_mapa": "Jaguapitã",
+   "info": {
+    "Município": "Jaguapitã – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "177,92 ha",
+    "Situação do CAR": "Analisado, aguardando atendimento a notificacao",
+    "Vegetação nativa (análise CS)": "5,2% do imóvel (5% a 10%)",
+    "Agricultura (análise CS)": "94,7% do imóvel (2023)",
+    "SIGEF (análise CS)": "Não localizado no SIGEF",
+    "APP estimada (análise CS)": "7,86 ha (9 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4111902&car=PR-4111902-E11C66818FB14A2DA6CB5ED0A38CC0E0"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F12.geojson"
+  },
+  {
+   "id": "F13",
+   "nome": "Fazenda Correntina",
+   "car": "PR-4126405-7E93A970F3024117990D0987E5B7A6CA",
+   "situacao": "Pendência crítica",
+   "area_ha": 720.8789,
+   "municipio_mapa": "Sertaneja",
+   "info": {
+    "Município": "Sertaneja – PR",
+    "Titular": "Esperança Verde Administração de Bens e Participações Societárias (empresa do grupo)",
+    "Área do imóvel (CAR)": "720,88 ha",
+    "Situação do CAR": "Analisado, aguardando atendimento a notificação",
+    "Vegetação nativa (análise CS)": "8,4% do imóvel (5% a 10%)",
+    "Agricultura (análise CS)": "91,0% do imóvel (2023)",
+    "SIGEF (análise CS)": "Não localizado no SIGEF",
+    "APP estimada (análise CS)": "0,00 ha (0 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4126405&car=PR-4126405-7E93A970F3024117990D0987E5B7A6CA"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F13.geojson"
+  },
+  {
+   "id": "F14",
+   "nome": "Fazenda Flora 1",
+   "car": "PR-4111803-F5F3AC24EF2944C5937279BCFEE1BD5B",
+   "situacao": "Pendências a verificar",
+   "area_ha": 30.3204,
+   "municipio_mapa": "Jacarezinho",
+   "info": {
+    "Município": "Jacarezinho – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "30,32 ha",
+    "Situação do CAR": "Aguardando analise",
+    "Vegetação nativa (análise CS)": "34,1% do imóvel (20% ou mais)",
+    "Agricultura (análise CS)": "65,9% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "8,58 ha (7 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4111803&car=PR-4111803-F5F3AC24EF2944C5937279BCFEE1BD5B"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Acompanhar a análise do CAR no SICAR",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F14.geojson"
+  },
+  {
+   "id": "F15",
+   "nome": "Fazenda Maria Fernanda",
+   "car": "PR-4126405-BA84CA19D71E4EF7BD911582DDAA7C9D",
+   "situacao": "Pendências a verificar",
+   "area_ha": 686.9368,
+   "municipio_mapa": "Sertaneja",
+   "info": {
+    "Município": "Sertaneja – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "677,24 ha",
+    "Situação do CAR": "Aguardando análise",
+    "Vegetação nativa (análise CS)": "16,9% do imóvel (10% a 20%)",
+    "Agricultura (análise CS)": "81,7% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "0,00 ha (0 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4126405&car=PR-4126405-BA84CA19D71E4EF7BD911582DDAA7C9D"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Acompanhar a análise do CAR no SICAR",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F15.geojson"
+  },
+  {
+   "id": "F16",
+   "nome": "Fazenda Modelo",
+   "car": "PR-4126504-38821B7BE775456AB0F4FDDB308F016C",
+   "situacao": "Pendência crítica",
+   "area_ha": 170.0037,
+   "municipio_mapa": "Sertanópolis",
+   "info": {
+    "Município": "Sertanópolis – PR",
+    "Titular": "Familiar do grupo (pessoa física)",
+    "Área do imóvel (CAR)": "159,03 ha",
+    "Situação do CAR": "Aguardando análise, após revisão ou atendimento da notificação",
+    "Vegetação nativa (análise CS)": "3,7% do imóvel (Menos de 5%)",
+    "Agricultura (análise CS)": "96,3% do imóvel (2023)",
+    "SIGEF (análise CS)": "Não localizado no SIGEF",
+    "APP estimada (análise CS)": "6,20 ha (2 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4126504&car=PR-4126504-38821B7BE775456AB0F4FDDB308F016C"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Notificação do SICAR respondida – acompanhar a nova análise",
+     "status": "Em andamento"
+    }
+   ],
+   "arquivo": "data/propriedades/F16.geojson"
+  },
+  {
+   "id": "F17",
+   "nome": "Fazenda Nossa Senhora Aparecida",
+   "car": "PR-4124707-FAE885FCA7704AAAB51A5B8984F99812",
+   "situacao": "Pendências a verificar",
+   "area_ha": 253.3293,
+   "municipio_mapa": "São Jerônimo da Serra",
+   "info": {
+    "Município": "São Jerônimo da Serra – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "253,33 ha",
+    "Situação do CAR": "Aguardando análise",
+    "Vegetação nativa (análise CS)": "95,4% do imóvel (20% ou mais)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "2,58 ha (0 trecho(s) de rio e 8 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4124707&car=PR-4124707-FAE885FCA7704AAAB51A5B8984F99812"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Acompanhar a análise do CAR no SICAR",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F17.geojson"
+  },
+  {
+   "id": "F18",
+   "nome": "Fazenda Nossa Senhora de Lourdes 2",
+   "car": "PR-4126504-F92FAF3794F143B9A12B277A3D38B474",
+   "situacao": "Pendências a verificar",
+   "area_ha": 15.2609,
+   "municipio_mapa": "Sertanópolis",
+   "info": {
+    "Município": "Sertanópolis – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "15,26 ha",
+    "Situação do CAR": "Aguardando análise",
+    "Vegetação nativa (análise CS)": "0% do imóvel ()",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "0,00 ha (1 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4126504&car=PR-4126504-F92FAF3794F143B9A12B277A3D38B474"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Acompanhar a análise do CAR no SICAR",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F18.geojson"
+  },
+  {
+   "id": "F19",
+   "nome": "Fazenda Nossa Senhora de Lourdes 3",
+   "car": "PR-4126504-817A37C2597B4BCB94C39A40FDF992B8",
+   "situacao": "Regular – ajustes documentais",
+   "area_ha": 7.1254,
+   "municipio_mapa": "Sertanópolis",
+   "info": {
+    "Município": "Sertanópolis – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "7,13 ha",
+    "Situação do CAR": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "Vegetação nativa (análise CS)": "3,5% do imóvel (Menos de 5%)",
+    "Agricultura (análise CS)": "96,5% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "0,00 ha (0 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4126504&car=PR-4126504-817A37C2597B4BCB94C39A40FDF992B8"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "CAR analisado e em conformidade com o Código Florestal",
+     "status": "Concluída"
+    }
+   ],
+   "arquivo": "data/propriedades/F19.geojson"
+  },
+  {
+   "id": "F20",
+   "nome": "Fazenda Santa Lúcia",
+   "car": "PR-4126504-640A54389E604BA1966BC31021CCF42F",
+   "situacao": "Pendências a verificar",
+   "area_ha": 245.8199,
+   "municipio_mapa": "Sertanópolis",
+   "info": {
+    "Município": "Sertanópolis – PR",
+    "Titular": "Familiar do grupo (pessoa física)",
+    "Área do imóvel (CAR)": "245,82 ha",
+    "Situação do CAR": "Em análise",
+    "Vegetação nativa (análise CS)": "11,5% do imóvel (10% a 20%)",
+    "Agricultura (análise CS)": "88,1% do imóvel (2023)",
+    "SIGEF (análise CS)": "Não localizado no SIGEF",
+    "APP estimada (análise CS)": "8,90 ha (3 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4126504&car=PR-4126504-640A54389E604BA1966BC31021CCF42F"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Acompanhar a análise do CAR no SICAR",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F20.geojson"
+  },
+  {
+   "id": "F21",
+   "nome": "Fazenda Santaracy/Gleba A",
+   "car": "PR-4113700-09303DBEEF78484A8DFB2A1565EBCE4B",
+   "situacao": "Pendência crítica",
+   "area_ha": 626.2639,
+   "municipio_mapa": "Londrina",
+   "info": {
+    "Município": "Londrina – PR",
+    "Titular": "Favoreto Barros Administradora de Bens Próprios Ltda (empresa do grupo)",
+    "Área do imóvel (CAR)": "626,26 ha",
+    "Situação do CAR": "Analisado, aguardando atendimento a notificação",
+    "Vegetação nativa (análise CS)": "98,1% do imóvel (20% ou mais)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "42,18 ha (1 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4113700&car=PR-4113700-09303DBEEF78484A8DFB2A1565EBCE4B"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F21.geojson"
+  },
+  {
+   "id": "F22",
+   "nome": "Fazenda Santo Angelo",
+   "car": "PR-4126504-8D32FFC8B2284B0F8F288ABAF50C0DDA",
+   "situacao": "Pendências a verificar",
+   "area_ha": 164.8105,
+   "municipio_mapa": "Sertanópolis",
+   "info": {
+    "Município": "Sertanópolis – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "164,81 ha",
+    "Situação do CAR": "Em análise",
+    "Vegetação nativa (análise CS)": "1,3% do imóvel (Menos de 5%)",
+    "Agricultura (análise CS)": "97,6% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "4,98 ha (3 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4126504&car=PR-4126504-8D32FFC8B2284B0F8F288ABAF50C0DDA"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Acompanhar a análise do CAR no SICAR",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F22.geojson"
+  },
+  {
+   "id": "F23",
+   "nome": "Fazenda São José - Gleba A-1",
+   "car": "PR-4113700-6AAEE51DD4A54F208018641FE5F933F5",
+   "situacao": "Pendência crítica",
+   "area_ha": 90.5335,
+   "municipio_mapa": "Londrina",
+   "info": {
+    "Município": "Londrina – PR",
+    "Titular": "Outro titular (pessoa física)",
+    "Área do imóvel (CAR)": "90,53 ha",
+    "Situação do CAR": "Analisado, aguardando atendimento a notificação",
+    "Vegetação nativa (análise CS)": "30,9% do imóvel (20% ou mais)",
+    "Agricultura (análise CS)": "69,1% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "1,60 ha (1 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4113700&car=PR-4113700-6AAEE51DD4A54F208018641FE5F933F5"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F23.geojson"
+  },
+  {
+   "id": "F24",
+   "nome": "Lote 116",
+   "car": "PR-4113700-FBE57608026449BC83C805F5D25A7A67",
+   "situacao": "Regular – ajustes documentais",
+   "area_ha": 3.7391,
+   "municipio_mapa": "Londrina",
+   "info": {
+    "Município": "Londrina – PR",
+    "Titular": "Familiar do grupo (pessoa física)",
+    "Área do imóvel (CAR)": "3,74 ha",
+    "Situação do CAR": "Analisado, em conformidade com a Lei nº 12.651/2012",
+    "Vegetação nativa (análise CS)": "17,2% do imóvel (10% a 20%)",
+    "SIGEF (análise CS)": "Não localizado no SIGEF",
+    "APP estimada (análise CS)": "0,58 ha (1 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4113700&car=PR-4113700-FBE57608026449BC83C805F5D25A7A67"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "CAR analisado e em conformidade com o Código Florestal",
+     "status": "Concluída"
+    }
+   ],
+   "arquivo": "data/propriedades/F24.geojson"
+  },
+  {
+   "id": "F25",
+   "nome": "Sítio Santana",
+   "car": "PR-4102802-855E2036561D408EBDEEED796763C2E8",
+   "situacao": "Pendências a verificar",
+   "area_ha": 5.3189,
+   "municipio_mapa": "Bela Vista do Paraíso",
+   "info": {
+    "Município": "Bela Vista do Paraíso – PR",
+    "Titular": "Familiar do grupo (pessoa física)",
+    "Área do imóvel (CAR)": "5,28 ha",
+    "Situação do CAR": "Aguardando análise",
+    "Vegetação nativa (análise CS)": "84,4% do imóvel (20% ou mais)",
+    "Agricultura (análise CS)": "15,6% do imóvel (2023)",
+    "SIGEF (análise CS)": "Não localizado no SIGEF",
+    "APP estimada (análise CS)": "0,00 ha (0 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4102802&car=PR-4102802-855E2036561D408EBDEEED796763C2E8"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Acompanhar a análise do CAR no SICAR",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F25.geojson"
   }
  ],
  "prazos": [
@@ -752,7 +1285,7 @@
   },
   {
    "data": "2027-02-08",
-   "titulo": "Faz. Bela Vista – captação DUIO 10713/2024 (titular a confirmar)",
+   "titulo": "Fazenda Flora – captação DUIO 10713/2024 (titular a confirmar)",
    "documento": {
     "titulo": "Raio-X do imóvel (PDF)",
     "arquivo": "docs/F04/raiox.pdf"
@@ -856,7 +1389,7 @@
   },
   {
    "data": "2022-07-22",
-   "titulo": "Fazenda Bela Vista – desmatamento PRODES/INPE de 5,45 ha (2022), além de 2019 e 2020: verificar autorização",
+   "titulo": "Fazenda Flora – desmatamento PRODES/INPE de 5,45 ha (2022), além de 2019 e 2020: verificar autorização",
    "documento": {
     "titulo": "Raio-X do imóvel (PDF)",
     "arquivo": "docs/F04/raiox.pdf"
@@ -1026,11 +1559,11 @@
  ],
  "programa": {
   "titulo": "O projeto",
-  "texto": "Gestão ambiental dos negócios de Pedro Favoreto Filho e da PFF. Fazendas Reunidas Ltda: imóveis rurais do CAR, armazéns, aviação agrícola, captações de água e barragens, com licenças do IAT, outorgas do SIGARH, prazos e pendências de cada imóvel. Inclui duas fazendas em Mato Grosso do Sul (Porto Murtinho e Batayporã), com dados dos recibos do CAR. Levantamento feito pela CS nas bases públicas (IAT, SIGARH, SICAR, SIGEF, Ibama, ANM e PRODES/INPE) em 13/12/2026, com o Raio-X completo de cada imóvel anexado à ficha. O vínculo de cada imóvel foi identificado pela localização das licenças e outorgas e deve ser confirmado (áreas próprias ou arrendadas).",
+  "texto": "Gestão ambiental dos negócios de Pedro Favoreto Filho e da PFF. Fazendas Reunidas Ltda: imóveis rurais do CAR, armazéns, aviação agrícola, captações de água e barragens, com licenças do IAT, outorgas do SIGARH, prazos e pendências de cada imóvel. Inclui duas fazendas em Mato Grosso do Sul (Porto Murtinho e Batayporã), com dados dos recibos do CAR. Levantamento feito pela CS nas bases públicas (IAT, SIGARH, SICAR, SIGEF, Ibama, ANM e PRODES/INPE) em 13/12/2026, com o Raio-X completo de cada imóvel anexado à ficha. Os imóveis seguem a listagem de CARs do grupo; 13 CARs de glebas da Fazenda Cachoeira e uma cópia da Fazenda Vale Verde estão cancelados no SICAR e não entram no mapa.",
   "etapas": [
    {
     "nome": "Etapa 1",
-    "texto": "– levantamento dos 2 titulares e dos 9 imóveis em 9 municípios do PR e do MS, com Raio-X de cada imóvel do PR (13/12/2026)."
+    "texto": "– levantamento dos titulares e de 24 imóveis do grupo em 12 municípios do PR e do MS, conforme a listagem de CARs do grupo (14/12/2026)."
    },
    {
     "nome": "Etapa 2",
