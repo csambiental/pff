@@ -600,7 +600,7 @@
    "id": "F08",
    "nome": "Fazenda Baguassu",
    "car": "MS-5006903-13EA41D3AD004A31A25B3256E4CD7EA1",
-   "situacao": "Pendência crítica",
+   "situacao": "Pendências a verificar",
    "area_ha": 20045.36,
    "municipio_mapa": "Porto Murtinho – MS",
    "info": {
@@ -609,13 +609,17 @@
     "Área do imóvel (CAR)": "20.045,36 ha (250,57 módulos fiscais)",
     "Situação do CAR": "Inscrito em 04/04/2020 · retificado em 09/04/2024 · sujeito à análise do IMASUL",
     "Área consolidada (CAR)": "6.432,80 ha (32,1%)",
-    "Vegetação nativa (CAR)": "13.511,34 ha (67,4%)",
-    "APP declarada (CAR)": "824,47 ha",
-    "Reserva legal (CAR)": "0 ha declarados – mínimo de 20% = 4.009,07 ha",
+    "Vegetação nativa (CAR)": "13.387,91 ha (66,8%)",
+    "APP declarada (CAR)": "1.208,56 ha (rios de 10 a 50 m, nascentes e declividade > 45°)",
+    "Reserva legal (CAR)": "4.008,57 ha propostos (20,0%) – atende o mínimo de 20%; falta aprovação do IMASUL",
     "Matrículas": "2 matrículas no cartório de Porto Murtinho",
-    "Observação": "Diferença de 2,94 ha entre a área das matrículas e o desenho do CAR (ajuste fino). Imóvel fora do Paraná: incluído pelo recibo do CAR. Perímetro no mapa e Raio-X completo em preparação."
+    "Observação": "Perímetro e feições do CAR (área do imóvel, reserva legal, APP e cobertura do solo) conforme arquivo do SICAR enviado pelo cliente em 14/12/2026."
    },
    "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=5006903&car=MS-5006903-13EA41D3AD004A31A25B3256E4CD7EA1"
+    },
     {
      "titulo": "Consulta pública do CAR (SICAR)",
      "arquivo": "https://consultapublica.car.gov.br/publico/imoveis/index"
@@ -623,7 +627,11 @@
    ],
    "adequacoes": [
     {
-     "nome": "Reserva legal não declarada: delimitar 4.009 ha de RL dentro dos 13.511 ha de vegetação nativa e retificar o CAR (não há déficit de vegetação)",
+     "nome": "Reserva legal de 4.008,57 ha proposta no CAR (20%): acompanhar a aprovação pelo IMASUL",
+     "status": "Em andamento"
+    },
+    {
+     "nome": "5,35 ha de APP em área antropizada não declarada como área consolidada: recompor ou declarar corretamente",
      "status": "Pendente"
     },
     {
@@ -633,22 +641,9 @@
     {
      "nome": "Levantar licenças e outorgas estaduais (IMASUL) da fazenda",
      "status": "Pendente"
-    },
-    {
-     "nome": "Gerar perímetro no mapa e Raio-X completo do imóvel",
-     "status": "Em andamento"
     }
    ],
-   "pontos": [
-    {
-     "nome": "Centro do imóvel (recibo do CAR)",
-     "coord": [
-      -57.09589,
-      -21.43604
-     ],
-     "descricao": "Fazenda Baguassu · 20.045 ha · PFF. Fazendas Reunidas Ltda"
-    }
-   ]
+   "arquivo": "data/propriedades/F08.geojson"
   },
   {
    "id": "F09",
@@ -667,10 +662,14 @@
     "APP declarada (CAR)": "23,44 ha",
     "Reserva legal (CAR)": "218,79 ha declarados (15,3%) – mínimo de 20% = 285,26 ha – déficit de 66,5 ha",
     "Matrículas": "4 matrículas no cartório de Batayporã",
-    "Observação": "Toda a vegetação nativa já está declarada como RL. Se a APP puder ser somada à RL (art. 15 do Código Florestal), o déficit cai para cerca de 43 ha. Imóvel fora do Paraná: incluído pelo recibo do CAR. Perímetro no mapa e Raio-X completo em preparação.",
+    "Observação": "Perímetro e feições do CAR conforme arquivo do SICAR enviado pelo cliente em 14/12/2026. Toda a vegetação nativa (218,79 ha) está proposta como RL.",
     "Desmatamento PRODES/INPE": "Após 2008: 1,55 ha (2016). Antes de 2008 (área consolidada): 121,7 ha (2000), 0,9 ha (2004) e 0,01 ha (2006) – Mata Atlântica"
    },
    "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=5002001&car=MS-5002001-896D216555284A0AAEB538440C28731E"
+    },
     {
      "titulo": "Consulta pública do CAR (SICAR)",
      "arquivo": "https://consultapublica.car.gov.br/publico/imoveis/index"
@@ -692,22 +691,9 @@
     {
      "nome": "Levantar licenças e outorgas estaduais (IMASUL) da fazenda",
      "status": "Pendente"
-    },
-    {
-     "nome": "Gerar perímetro no mapa e Raio-X completo do imóvel",
-     "status": "Em andamento"
     }
    ],
-   "pontos": [
-    {
-     "nome": "Centro do imóvel (recibo do CAR)",
-     "coord": [
-      -53.23977,
-      -22.18249
-     ],
-     "descricao": "Fazenda São Judas Tadeu · 1.426 ha · Pedro Favoreto Filho"
-    }
-   ]
+   "arquivo": "data/propriedades/F09.geojson"
   },
   {
    "id": "F10",
