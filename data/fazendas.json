@@ -860,7 +860,8 @@
     "Vegetação nativa (análise CS)": "34,1% do imóvel (20% ou mais)",
     "Agricultura (análise CS)": "65,9% do imóvel (2023)",
     "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
-    "APP estimada (análise CS)": "8,58 ha (7 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)"
+    "APP estimada (análise CS)": "8,58 ha (7 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)",
+    "Perímetro": "Coincide 100% com a parcela SIGEF \"Fazenda Flora – Parte 1\" (30,39 ha, certificada em 2016, mesmo código INCRA da Fazenda Flora), a cerca de 250 m do CAR principal da Fazenda Flora"
    },
    "documentos": [
     {
@@ -873,6 +874,14 @@
     }
    ],
    "adequacoes": [
+    {
+     "nome": "Conferir o vínculo: gleba separada da Fazenda Flora; a listagem indica a mesma matrícula do CAR principal, mas o SIGEF registra outra – confirmar a matrícula e se a gleba deve ficar em CAR próprio ou ser incluída no CAR da Fazenda Flora",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Sobreposição de 4,5% com CAR vizinho (que está com notificação pendente): ajustar a divisa",
+     "status": "Pendente"
+    },
     {
      "nome": "Acompanhar a análise do CAR no SICAR",
      "status": "Pendente"
