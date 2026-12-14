@@ -7,11 +7,11 @@
  "atualizado_em": "2026-12-14",
  "resumo": [
   {
-   "valor": "35",
+   "valor": "36",
    "rotulo": "imóveis rurais do grupo (PR e MS)"
   },
   {
-   "valor": "40.944",
+   "valor": "41.936",
    "rotulo": "hectares (CAR)"
   },
   {
@@ -843,11 +843,11 @@
     "Titular": "Pedro Favoreto Filho",
     "Área do imóvel (CAR)": "30,32 ha",
     "Situação do CAR": "Aguardando analise",
+    "Perímetro": "Coincide 100% com a parcela SIGEF \"Fazenda Flora – Parte 1\" (30,39 ha, certificada em 2016, mesmo código INCRA da Fazenda Flora), a cerca de 250 m do CAR principal da Fazenda Flora",
     "Vegetação nativa (análise CS)": "34,1% do imóvel (20% ou mais)",
     "Agricultura (análise CS)": "65,9% do imóvel (2023)",
     "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
-    "APP estimada (análise CS)": "8,58 ha (7 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)",
-    "Perímetro": "Coincide 100% com a parcela SIGEF \"Fazenda Flora – Parte 1\" (30,39 ha, certificada em 2016, mesmo código INCRA da Fazenda Flora), a cerca de 250 m do CAR principal da Fazenda Flora"
+    "APP estimada (análise CS)": "8,58 ha (7 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)"
    },
    "documentos": [
     {
@@ -1619,6 +1619,45 @@
     }
    ],
    "arquivo": "data/propriedades/F36.geojson"
+  },
+  {
+   "id": "F37",
+   "nome": "Fazenda Vale Verde",
+   "car": "PR-4102802-EA63B9A4C35F42DC9EC741C61CEC5D79",
+   "situacao": "Pendência crítica",
+   "area_ha": 992.2,
+   "municipio_mapa": "Bandeirantes",
+   "info": {
+    "Município": "Bandeirantes – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "992,20 ha",
+    "Situação do CAR": "Cancelado por decisão administrativa (inscrito em 17/12/2017) – nenhum CAR ativo cobre o imóvel na base do SICAR/IAT",
+    "Vegetação nativa (análise CS)": "25,2% do imóvel (20% ou mais)",
+    "Agricultura (análise CS)": "73,0% do imóvel (2023)",
+    "SIGEF (análise CS)": "",
+    "APP estimada (análise CS)": "41,48 ha (168 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4102802&car=PR-4102802-EA63B9A4C35F42DC9EC741C61CEC5D79"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "CAR cancelado e sem CAR ativo sobre a área: confirmar se houve nova inscrição; se não houver, inscrever o imóvel no CAR (sem CAR ativo: restrição de crédito rural e fora do PRA)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Dentro da área há um CAR ativo de 49 ha (PR-4102802-9644EC93…, de 2021, aguardando análise): verificar se é desmembramento do grupo ou de terceiro",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F37.geojson"
   }
  ],
  "prazos": [
@@ -1938,11 +1977,11 @@
  ],
  "programa": {
   "titulo": "O projeto",
-  "texto": "Gestão ambiental dos negócios de Pedro Favoreto Filho e da PFF. Fazendas Reunidas Ltda: imóveis rurais do CAR, armazéns, aviação agrícola, captações de água e barragens, com licenças do IAT, outorgas do SIGARH, prazos e pendências de cada imóvel. Inclui duas fazendas em Mato Grosso do Sul (Porto Murtinho e Batayporã), com dados dos recibos do CAR. Levantamento feito pela CS nas bases públicas (IAT, SIGARH, SICAR, SIGEF, Ibama, ANM e PRODES/INPE) em 13/12/2026, com o Raio-X completo de cada imóvel anexado à ficha. Os imóveis seguem a listagem de CARs do grupo; 13 CARs de glebas da Fazenda Cachoeira e uma cópia da Fazenda Vale Verde estão cancelados no SICAR e não entram no mapa.",
+  "texto": "Gestão ambiental dos negócios de Pedro Favoreto Filho e da PFF. Fazendas Reunidas Ltda: imóveis rurais do CAR, armazéns, aviação agrícola, captações de água e barragens, com licenças do IAT, outorgas do SIGARH, prazos e pendências de cada imóvel. Inclui duas fazendas em Mato Grosso do Sul (Porto Murtinho e Batayporã), com dados dos recibos do CAR. Levantamento feito pela CS nas bases públicas (IAT, SIGARH, SICAR, SIGEF, Ibama, ANM e PRODES/INPE) em 13/12/2026, com o Raio-X completo de cada imóvel anexado à ficha. Os imóveis seguem a listagem de CARs do grupo; 13 CARs de glebas da Fazenda Cachoeira estão cancelados no SICAR e não entram no mapa; a Fazenda Vale Verde aparece com o CAR cancelado, por não ter CAR ativo.",
   "etapas": [
    {
     "nome": "Etapa 1",
-    "texto": "– levantamento dos titulares e de 35 imóveis do grupo em 17 municípios do PR e do MS, conforme a listagem de CARs do grupo (14/12/2026)."
+    "texto": "– levantamento dos titulares e de 36 imóveis do grupo em 17 municípios do PR e do MS, conforme a listagem de CARs do grupo (14/12/2026)."
    },
    {
     "nome": "Etapa 2",
