@@ -55,7 +55,8 @@
     "Vegetação nativa (análise CS)": "2,0% do imóvel (Menos de 5%)",
     "Agricultura (análise CS)": "97,7% do imóvel (2023)",
     "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
-    "APP estimada (análise CS)": "1,87 ha (6 trecho(s) de rio e 5 nascente(s) no entorno de 300 m)"
+    "APP estimada (análise CS)": "1,87 ha (6 trecho(s) de rio e 5 nascente(s) no entorno de 300 m)",
+    "Histórico (IAT)": "Armazém: RLO 16.247 (2013–2018) → LP ampliação 117.345 (2016) → RLO 153.358 (2019–2023) → RLO 314.337 (2024–2028). Agrotóxicos: LP 113.044 → LI 139.121 → LO 150.817 (até 11/2022) → DLAM 283.410 (até 2032)"
    },
    "documentos": [
     {
@@ -68,6 +69,10 @@
     }
    ],
    "adequacoes": [
+    {
+     "nome": "Intervalo sem licença do armazém? RLO 153.358 venceu em 24/01/2023 e a RLO 314.337 só saiu em 06/02/2024 – conferir se a renovação foi protocolada 120 dias antes do vencimento",
+     "status": "Pendente"
+    },
     {
      "nome": "Responder a notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
      "status": "Pendente"
@@ -474,12 +479,13 @@
     "Área do imóvel (CAR)": "1.933,63 ha",
     "Situação do CAR": "Aguardando análise (notificação já respondida)",
     "SIGEF": "Certificado",
-    "Licença": "LO 268.232 vencida em 25/04/2026",
+    "Licença": "LO 268.232 vencida em 25/04/2026 · DLAM 165.347 vencida em 21/07/2025 (ponto a 300 m do armazém)",
     "Regularização estimada (Raio-X)": "R$ 24.000",
     "Vegetação nativa (análise CS)": "25,6% do imóvel (20% ou mais)",
     "Agricultura (análise CS)": "73,4% do imóvel (2023)",
     "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
-    "APP estimada (análise CS)": "89,31 ha (39 trecho(s) de rio e 10 nascente(s) no entorno de 300 m)"
+    "APP estimada (análise CS)": "89,31 ha (39 trecho(s) de rio e 10 nascente(s) no entorno de 300 m)",
+    "Histórico (IAT)": "LP 139.122 (2018) → LI 146.748 (2018) → LO 268.232 (2022–2026)"
    },
    "documentos": [
     {
@@ -494,6 +500,10 @@
    "adequacoes": [
     {
      "nome": "Renovar a LO 268.232 do armazém (vencida em 25/04/2026)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "DLAM 165.347 (beneficiamento e armazenagem) vencida em 21/07/2025: renovar ou confirmar se a atividade foi incorporada à LO",
      "status": "Pendente"
     },
     {
@@ -855,6 +865,14 @@
   {
    "data": "2016-09-21",
    "titulo": "Fazenda São Judas Tadeu (MS) – desmatamento PRODES/INPE de 1,55 ha (2016): verificar autorização"
+  },
+  {
+   "data": "2025-07-21",
+   "titulo": "Jaguapitã – DLAM 165.347 do armazém (vencida)",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F06/raiox.pdf"
+   }
   }
  ],
  "camadas": [
