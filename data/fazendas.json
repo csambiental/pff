@@ -7,15 +7,15 @@
  "atualizado_em": "2026-12-14",
  "resumo": [
   {
-   "valor": "24",
+   "valor": "35",
    "rotulo": "imóveis rurais do grupo (PR e MS)"
   },
   {
-   "valor": "34.290",
+   "valor": "40.944",
    "rotulo": "hectares (CAR)"
   },
   {
-   "valor": "6",
+   "valor": "7",
    "rotulo": "titulares (PF, PJ e familiares)"
   },
   {
@@ -1240,6 +1240,390 @@
     }
    ],
    "arquivo": "data/propriedades/F25.geojson"
+  },
+  {
+   "id": "F26",
+   "nome": "Fazenda Bom Jesus",
+   "car": "PR-4121356-EF3948366CA44735B5336B4C2BB77ADC",
+   "situacao": "Pendência crítica",
+   "area_ha": 2435.6324,
+   "municipio_mapa": "Rancho Alegre D'Oeste",
+   "info": {
+    "Município": "Rancho Alegre D'Oeste – PR",
+    "Titular": "Familiar do grupo (pessoa física)",
+    "Área do imóvel (CAR)": "2.435,63 ha",
+    "Situação do CAR": "Aguardando analise, apos revisao ou atendimento da notificacao",
+    "Vegetação nativa (análise CS)": "14,7% do imóvel (10% a 20%)",
+    "Agricultura (análise CS)": "82,9% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "133,76 ha (33 trecho(s) de rio e 12 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4121356&car=PR-4121356-EF3948366CA44735B5336B4C2BB77ADC"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Notificação do SICAR respondida – acompanhar a nova análise",
+     "status": "Em andamento"
+    }
+   ],
+   "arquivo": "data/propriedades/F26.geojson"
+  },
+  {
+   "id": "F27",
+   "nome": "Fazenda Itapuã Paraná",
+   "car": "PR-4103701-23F63FDF99D244008B9345B683557F21",
+   "situacao": "Pendência crítica",
+   "area_ha": 178.6597,
+   "municipio_mapa": "Cambé",
+   "info": {
+    "Município": "Cambé – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "178,66 ha",
+    "Situação do CAR": "Analisado, aguardando atendimento a notificacao",
+    "Vegetação nativa (análise CS)": "9,2% do imóvel (5% a 10%)",
+    "Agricultura (análise CS)": "90,2% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "5,80 ha (3 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4103701&car=PR-4103701-23F63FDF99D244008B9345B683557F21"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F27.geojson"
+  },
+  {
+   "id": "F28",
+   "nome": "Fazenda Planalto",
+   "car": "PR-4100806-5CBD79B6D11A491589E31767CF5290AE",
+   "situacao": "Pendência crítica",
+   "area_ha": 1081.8353,
+   "municipio_mapa": "Alvorada do Sul",
+   "info": {
+    "Município": "Alvorada do Sul – PR",
+    "Titular": "Familiar do grupo (pessoa física)",
+    "Área do imóvel (CAR)": "1.081,83 ha",
+    "Situação do CAR": "Aguardando analise, apos revisao ou atendimento da notificacao",
+    "Vegetação nativa (análise CS)": "22,1% do imóvel (20% ou mais)",
+    "Agricultura (análise CS)": "50,9% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "29,49 ha (7 trecho(s) de rio e 5 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4100806&car=PR-4100806-5CBD79B6D11A491589E31767CF5290AE"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Notificação do SICAR respondida – acompanhar a nova análise",
+     "status": "Em andamento"
+    }
+   ],
+   "arquivo": "data/propriedades/F28.geojson"
+  },
+  {
+   "id": "F29",
+   "nome": "Fazenda Santa Lina",
+   "car": "PR-4103701-42EC5F57948047B994DBED108CE8AFD4",
+   "situacao": "Pendência crítica",
+   "area_ha": 1663.5716,
+   "municipio_mapa": "Cambé",
+   "info": {
+    "Município": "Cambé – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "1.652,46 ha",
+    "Situação do CAR": "Aguardando analise, apos revisao ou atendimento da notificacao",
+    "Vegetação nativa (análise CS)": "12,6% do imóvel (10% a 20%)",
+    "Agricultura (análise CS)": "87,3% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "59,03 ha (11 trecho(s) de rio e 4 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4103701&car=PR-4103701-42EC5F57948047B994DBED108CE8AFD4"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Notificação do SICAR respondida – acompanhar a nova análise",
+     "status": "Em andamento"
+    }
+   ],
+   "arquivo": "data/propriedades/F29.geojson"
+  },
+  {
+   "id": "F30",
+   "nome": "Fazenda Santa Terezinha",
+   "car": "PR-4111001-4F5E6A656E0144E9950A2C369EA7C635",
+   "situacao": "Pendência crítica",
+   "area_ha": 512.6835,
+   "municipio_mapa": "Itambaracá",
+   "info": {
+    "Município": "Itambaracá – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "512,68 ha",
+    "Situação do CAR": "Aguardando analise, apos revisao ou atendimento da notificacao",
+    "Vegetação nativa (análise CS)": "29,5% do imóvel (20% ou mais)",
+    "Agricultura (análise CS)": "68,0% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "8,44 ha (100 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4111001&car=PR-4111001-4F5E6A656E0144E9950A2C369EA7C635"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Notificação do SICAR respondida – acompanhar a nova análise",
+     "status": "Em andamento"
+    }
+   ],
+   "arquivo": "data/propriedades/F30.geojson"
+  },
+  {
+   "id": "F31",
+   "nome": "Fazenda São Cristóvão",
+   "car": "PR-4125753-C2EED7CE30B244C39B912D2E91DA4909",
+   "situacao": "Pendência crítica",
+   "area_ha": 256.8718,
+   "municipio_mapa": "São Pedro do Iguaçu",
+   "info": {
+    "Município": "São Pedro do Iguaçu – PR",
+    "Titular": "Não identificado no demonstrativo do CAR",
+    "Área do imóvel (CAR)": "250,70 ha",
+    "Situação do CAR": "Aguardando analise, apos revisao ou atendimento da notificacao",
+    "Vegetação nativa (análise CS)": "0% do imóvel ()",
+    "SIGEF (análise CS)": "Não localizado no SIGEF",
+    "APP estimada (análise CS)": "22,39 ha (11 trecho(s) de rio e 4 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4125753&car=PR-4125753-C2EED7CE30B244C39B912D2E91DA4909"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Notificação do SICAR respondida – acompanhar a nova análise",
+     "status": "Em andamento"
+    }
+   ],
+   "arquivo": "data/propriedades/F31.geojson"
+  },
+  {
+   "id": "F32",
+   "nome": "Fazenda São Domingos",
+   "car": "PR-4100806-C63F40C8F5CF40158E0F5A62B2589886",
+   "situacao": "Pendência crítica",
+   "area_ha": 211.3667,
+   "municipio_mapa": "Alvorada do Sul",
+   "info": {
+    "Município": "Alvorada do Sul – PR",
+    "Titular": "Familiar do grupo (pessoa física)",
+    "Área do imóvel (CAR)": "211,37 ha",
+    "Situação do CAR": "Analisado, aguardando atendimento a notificacao",
+    "Vegetação nativa (análise CS)": "6,9% do imóvel (5% a 10%)",
+    "Agricultura (análise CS)": "93,1% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "9,48 ha (2 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4100806&car=PR-4100806-C63F40C8F5CF40158E0F5A62B2589886"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F32.geojson"
+  },
+  {
+   "id": "F33",
+   "nome": "Lote 139-F (Sítio Caçadores)",
+   "car": "PR-4103701-B12CEBFB036E4748B3A437FDE165AEC5",
+   "situacao": "Regular – ajustes documentais",
+   "area_ha": 7.2601,
+   "municipio_mapa": "Cambé",
+   "info": {
+    "Município": "Cambé – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "7,26 ha",
+    "Situação do CAR": "Analisado, em conformidade com a Lei n 12.651/2012",
+    "Vegetação nativa (análise CS)": "0% do imóvel (Menos de 5%)",
+    "Agricultura (análise CS)": "100,0% do imóvel (2023)",
+    "SIGEF (análise CS)": "Não localizado no SIGEF",
+    "APP estimada (análise CS)": "0,00 ha (0 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4103701&car=PR-4103701-B12CEBFB036E4748B3A437FDE165AEC5"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "CAR analisado e em conformidade com o Código Florestal",
+     "status": "Concluída"
+    }
+   ],
+   "arquivo": "data/propriedades/F33.geojson"
+  },
+  {
+   "id": "F34",
+   "nome": "Lote 139-G (Sítio Caçadores)",
+   "car": "PR-4103701-704852EDA29D42878F0986E6FE032909",
+   "situacao": "Regular – ajustes documentais",
+   "area_ha": 12.1158,
+   "municipio_mapa": "Cambé",
+   "info": {
+    "Município": "Cambé – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "12,12 ha",
+    "Situação do CAR": "Analisado, em conformidade com a Lei n 12.651/2012",
+    "Vegetação nativa (análise CS)": "0% do imóvel (Menos de 5%)",
+    "Agricultura (análise CS)": "100,0% do imóvel (2023)",
+    "SIGEF (análise CS)": "Não localizado no SIGEF",
+    "APP estimada (análise CS)": "0,00 ha (0 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4103701&car=PR-4103701-704852EDA29D42878F0986E6FE032909"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "CAR analisado e em conformidade com o Código Florestal",
+     "status": "Concluída"
+    }
+   ],
+   "arquivo": "data/propriedades/F34.geojson"
+  },
+  {
+   "id": "F35",
+   "nome": "Sítio Floresta (T11 Santa Lina)",
+   "car": "PR-4103701-FF7AF5FC06FB4FC5A84D5EB43BD34046",
+   "situacao": "Pendência crítica",
+   "area_ha": 170.8003,
+   "municipio_mapa": "Cambé",
+   "info": {
+    "Município": "Cambé – PR",
+    "Titular": "Pedro Favoreto Filho",
+    "Área do imóvel (CAR)": "170,80 ha",
+    "Situação do CAR": "Analisado, aguardando atendimento a notificacao",
+    "Vegetação nativa (análise CS)": "25,6% do imóvel (20% ou mais)",
+    "Agricultura (análise CS)": "74,4% do imóvel (2023)",
+    "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
+    "APP estimada (análise CS)": "2,49 ha (6 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Licenças e outorgas – Pedro Favoreto Filho (relatório unificado)",
+     "arquivo": "docs/titulares/licencas-outorgas-pedro.pdf"
+    },
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4103701&car=PR-4103701-FF7AF5FC06FB4FC5A84D5EB43BD34046"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F35.geojson"
+  },
+  {
+   "id": "F36",
+   "nome": "Sítio Santo Antônio (Froes) / Fazenda São Paulo",
+   "car": "PR-4100806-1CD2F79F417540138108F5DC23D24F42",
+   "situacao": "Pendência crítica",
+   "area_ha": 123.4529,
+   "municipio_mapa": "Alvorada do Sul",
+   "info": {
+    "Município": "Alvorada do Sul – PR",
+    "Titular": "Familiar do grupo (pessoa física)",
+    "Área do imóvel (CAR)": "123,45 ha",
+    "Situação do CAR": "Analisado, aguardando atendimento a notificacao",
+    "Vegetação nativa (análise CS)": "0,1% do imóvel (Menos de 5%)",
+    "Agricultura (análise CS)": "99,9% do imóvel (2023)",
+    "SIGEF (análise CS)": "Não localizado no SIGEF",
+    "APP estimada (análise CS)": "3,37 ha (2 trecho(s) de rio e 1 nascente(s) no entorno de 300 m)"
+   },
+   "documentos": [
+    {
+     "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
+     "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=4100806&car=PR-4100806-1CD2F79F417540138108F5DC23D24F42"
+    }
+   ],
+   "adequacoes": [
+    {
+     "nome": "Responder à notificação do SICAR (ajustes de perímetro, APP, reserva legal ou documentos)",
+     "status": "Pendente"
+    }
+   ],
+   "arquivo": "data/propriedades/F36.geojson"
   }
  ],
  "prazos": [
@@ -1563,7 +1947,7 @@
   "etapas": [
    {
     "nome": "Etapa 1",
-    "texto": "– levantamento dos titulares e de 24 imóveis do grupo em 12 municípios do PR e do MS, conforme a listagem de CARs do grupo (14/12/2026)."
+    "texto": "– levantamento dos titulares e de 35 imóveis do grupo em 17 municípios do PR e do MS, conforme a listagem de CARs do grupo (14/12/2026)."
    },
    {
     "nome": "Etapa 2",
