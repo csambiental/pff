@@ -331,7 +331,8 @@
     "Vegetação nativa (análise CS)": "10,9% do imóvel (10% a 20%)",
     "Agricultura (análise CS)": "88,0% do imóvel (2023)",
     "SIGEF (análise CS)": "Certificado (≥ 50% da área)",
-    "APP estimada (análise CS)": "53,12 ha (17 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)"
+    "APP estimada (análise CS)": "53,12 ha (17 trecho(s) de rio e 0 nascente(s) no entorno de 300 m)",
+    "Desmatamento PRODES/INPE após 2008": "9,61 ha dentro do imóvel: 2,67 ha (2019), 1,49 ha (2020) e 5,45 ha (2022) – Mata Atlântica"
    },
    "documentos": [
     {
@@ -344,6 +345,10 @@
     }
    ],
    "adequacoes": [
+    {
+     "nome": "Desmatamento detectado pelo PRODES/INPE após 2008 (9,61 ha em 2019, 2020 e 2022): verificar autorização de supressão do IAT; sem autorização, há risco de autuação, embargo e restrição de crédito rural – recompor ou regularizar",
+     "status": "Pendente"
+    },
     {
      "nome": "Renovar a DLAM 153.708 do armazém (vencida em 07/01/2025)",
      "status": "Pendente"
@@ -651,7 +656,8 @@
     "APP declarada (CAR)": "23,44 ha",
     "Reserva legal (CAR)": "218,79 ha declarados (15,3%) – mínimo de 20% = 285,26 ha – déficit de 66,5 ha",
     "Matrículas": "4 matrículas no cartório de Batayporã",
-    "Observação": "Toda a vegetação nativa já está declarada como RL. Se a APP puder ser somada à RL (art. 15 do Código Florestal), o déficit cai para cerca de 43 ha. Imóvel fora do Paraná: incluído pelo recibo do CAR. Perímetro no mapa e Raio-X completo em preparação."
+    "Observação": "Toda a vegetação nativa já está declarada como RL. Se a APP puder ser somada à RL (art. 15 do Código Florestal), o déficit cai para cerca de 43 ha. Imóvel fora do Paraná: incluído pelo recibo do CAR. Perímetro no mapa e Raio-X completo em preparação.",
+    "Desmatamento PRODES/INPE": "Após 2008: 1,55 ha (2016). Antes de 2008 (área consolidada): 121,7 ha (2000), 0,9 ha (2004) e 0,01 ha (2006) – Mata Atlântica"
    },
    "documentos": [
     {
@@ -662,6 +668,10 @@
    "adequacoes": [
     {
      "nome": "Reserva legal: déficit de 66,5 ha (cerca de 43 ha se a APP entrar no cômputo) – recompor, regenerar ou compensar via PRA",
+     "status": "Pendente"
+    },
+    {
+     "nome": "Desmatamento detectado pelo PRODES/INPE em 2016 (1,55 ha): verificar autorização de supressão do IMASUL; sem autorização, recompor e incluir no PRA",
      "status": "Pendente"
     },
     {
@@ -833,6 +843,18 @@
     "titulo": "Raio-X do imóvel (PDF)",
     "arquivo": "docs/F01/raiox.pdf"
    }
+  },
+  {
+   "data": "2022-07-22",
+   "titulo": "Fazenda Bela Vista – desmatamento PRODES/INPE de 5,45 ha (2022), além de 2019 e 2020: verificar autorização",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F04/raiox.pdf"
+   }
+  },
+  {
+   "data": "2016-09-21",
+   "titulo": "Fazenda São Judas Tadeu (MS) – desmatamento PRODES/INPE de 1,55 ha (2016): verificar autorização"
   }
  ],
  "camadas": [
@@ -986,7 +1008,7 @@
  ],
  "programa": {
   "titulo": "O projeto",
-  "texto": "Gestão ambiental dos negócios de Pedro Favoreto Filho e da PFF. Fazendas Reunidas Ltda: imóveis rurais do CAR, armazéns, aviação agrícola, captações de água e barragens, com licenças do IAT, outorgas do SIGARH, prazos e pendências de cada imóvel. Inclui duas fazendas em Mato Grosso do Sul (Porto Murtinho e Batayporã), com dados dos recibos do CAR. Levantamento feito pela CS nas bases públicas (IAT, SIGARH, SICAR, SIGEF, Ibama e ANM) em 13/12/2026, com o Raio-X completo de cada imóvel anexado à ficha. O vínculo de cada imóvel foi identificado pela localização das licenças e outorgas e deve ser confirmado (áreas próprias ou arrendadas).",
+  "texto": "Gestão ambiental dos negócios de Pedro Favoreto Filho e da PFF. Fazendas Reunidas Ltda: imóveis rurais do CAR, armazéns, aviação agrícola, captações de água e barragens, com licenças do IAT, outorgas do SIGARH, prazos e pendências de cada imóvel. Inclui duas fazendas em Mato Grosso do Sul (Porto Murtinho e Batayporã), com dados dos recibos do CAR. Levantamento feito pela CS nas bases públicas (IAT, SIGARH, SICAR, SIGEF, Ibama, ANM e PRODES/INPE) em 13/12/2026, com o Raio-X completo de cada imóvel anexado à ficha. O vínculo de cada imóvel foi identificado pela localização das licenças e outorgas e deve ser confirmado (áreas próprias ou arrendadas).",
   "etapas": [
    {
     "nome": "Etapa 1",
