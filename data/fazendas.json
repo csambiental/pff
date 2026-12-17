@@ -600,7 +600,7 @@
    "id": "F08",
    "nome": "Fazenda Baguassu",
    "car": "MS-5006903-13EA41D3AD004A31A25B3256E4CD7EA1",
-   "situacao": "Pendências a verificar",
+   "situacao": "Pendência crítica",
    "area_ha": 20045.36,
    "municipio_mapa": "Porto Murtinho – MS",
    "info": {
@@ -613,9 +613,14 @@
     "APP declarada (CAR)": "1.208,56 ha (rios de 10 a 50 m, nascentes e declividade > 45°)",
     "Reserva legal (CAR)": "4.008,57 ha propostos (20,0%) – atende o mínimo de 20%; falta aprovação do IMASUL",
     "Matrículas": "2 matrículas no cartório de Porto Murtinho",
-    "Observação": "Perímetro e feições do CAR (área do imóvel, reserva legal, APP e cobertura do solo) conforme arquivo do SICAR enviado pelo cliente em 14/12/2026."
+    "Observação": "Perímetro e feições do CAR (área do imóvel, reserva legal, APP e cobertura do solo) conforme arquivo do SICAR enviado pelo cliente em 14/12/2026.",
+    "Uso da terra (TerraClass Cerrado 2024)": "Vegetação primária 7.912 ha (39,2%) · secundária/regeneração 5.515 ha (27,4%) · pastagem 6.235 ha (30,9%) · agricultura 350 ha (1,7%) · desflorestamento no ano 41,4 ha"
    },
    "documentos": [
+    {
+     "titulo": "Raio-X do imóvel (PDF)",
+     "arquivo": "docs/F08/raiox.pdf"
+    },
     {
      "titulo": "Raio-X automático do imóvel (Análise Rural CS)",
      "arquivo": "https://csambiental.github.io/territoriogeo/analise/?m=5006903&car=MS-5006903-13EA41D3AD004A31A25B3256E4CD7EA1"
@@ -626,6 +631,10 @@
     }
    ],
    "adequacoes": [
+    {
+     "nome": "TerraClass 2024 aponta 41,4 ha de desflorestamento no ano: conferir autorização de supressão do IMASUL; sem autorização, risco de autuação, embargo e bloqueio de crédito",
+     "status": "Pendente"
+    },
     {
      "nome": "Reserva legal de 4.008,57 ha proposta no CAR (20%): acompanhar a aprovação pelo IMASUL",
      "status": "Em andamento"
@@ -1823,6 +1832,14 @@
    "documento": {
     "titulo": "Raio-X do imóvel (PDF)",
     "arquivo": "docs/F06/raiox.pdf"
+   }
+  },
+  {
+   "data": "2024-12-31",
+   "titulo": "Fazenda Baguassu (MS) – desflorestamento de 41,4 ha no TerraClass 2024: verificar autorização",
+   "documento": {
+    "titulo": "Raio-X do imóvel (PDF)",
+    "arquivo": "docs/F08/raiox.pdf"
    }
   }
  ],
